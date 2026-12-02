@@ -6,7 +6,7 @@ Welcome to my **DitroniX GitHub Pages**, pertaining to the various  [Project Rep
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-[Compare DitroniX Mains Power IoT Energy Monitor Options](https://ditronix.net/pages/compare-mains-power-energy-monitors)
+[![Compare DitroniX Mains Power IoT Energy Monitor Options](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png)](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 
 ## New DitroniX Website and Shop Online
 
