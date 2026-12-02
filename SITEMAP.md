@@ -2,7 +2,7 @@
 
 Browse documentation for all public DitroniX GitHub projects. Open a project’s repository files or wiki pages to find setup guides, technical notes and examples.
 
-45 public repositories · 335 repository documents · 446 wiki pages
+45 public repositories · 335 text documents · 323 distinct PDFs across 1,045 repository locations · 446 wiki pages
 
 [DitroniX Support](https://ditronix.net/pages/support)
 
@@ -17,6 +17,44 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Code/README.md](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Code/README.md)
 - [Datasheets and Information/README.md](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/README.md)
 - [README.md](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (32)</summary>
+
+- [Certification/E22-900MM22S FCC.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/E22-900MM22S%20FCC.pdf)
+- [Certification/ESP32-C6 Thread V1.3 Interoperability Certification.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6%20Thread%20V1.3%20Interoperability%20Certification.pdf)
+- [Certification/ESP32-C6 Zigbee 3.0 R23 Compliant Platform Certification.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6%20Zigbee%203.0%20R23%20Compliant%20Platform%20Certification.pdf)
+- [Certification/ESP32-C6 modules BQB Certification.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6%20modules%20BQB%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 CE Certification.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1%20CE%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 FCC Certification.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1%20FCC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 IC Certification.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1%20IC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 NCC .pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1%20NCC%C2%A0.pdf)
+- [Certification/ESP32-C6-MINI-1 RCM Certification.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1%20RCM%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 TELEC Certification.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1%20TELEC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 WFA Certification.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1%20WFA%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U CE Certification.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1U%20CE%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U FCC Certification.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1U%20FCC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U IC Certification.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1U%20IC%20Certification.pdf)
+- [Certification/ESP32-C6\_Thread\_1.4\_Certificate.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6_Thread_1.4_Certificate.pdf)
+- [Datasheets and Information/AQIL ESP32C6 LoRa SCD41 SDK v1.2603.102 Schematic BLK.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIL%20ESP32C6%20LoRa%20SCD41%20SDK%20v1.2603.102%20Schematic%20BLK.pdf)
+- [Datasheets and Information/AQIL ESP32C6 LoRa SCD41 SDK v1.2603.102 Schematic.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIL%20ESP32C6%20LoRa%20SCD41%20SDK%20v1.2603.102%20Schematic.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/BME280\_DS001-10 Datasheet.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/BME280_DS001-10%20Datasheet.pdf)
+- [Datasheets and Information/Chipanalog CS48520D Datasheet.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/Chipanalog%20CS48520D%20Datasheet.pdf)
+- [Datasheets and Information/DitroniX.net Lora Topology Overview.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/DitroniX.net%20Lora%20Topology%20Overview.pdf)
+- [Datasheets and Information/DitroniX.net-Lora-Topology-Overview.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/DitroniX.net-Lora-Topology-Overview.pdf)
+- [Datasheets and Information/E22-900M22S\_UserManual\_EN\_v1.4.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/E22-900M22S_UserManual_EN_v1.4.pdf)
+- [Datasheets and Information/E22-900MM22S Datasheet.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/E22-900MM22S%20Datasheet.pdf)
+- [Datasheets and Information/ESP32-C6 Mini 1 Datasheet.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/ESP32-C6%20Mini%201%20Datasheet.pdf)
+- [Datasheets and Information/ESP32-C6 Technical Reference Manual.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/ESP32-C6%20Technical%20Reference%20Manual.pdf)
+- [Datasheets and Information/SCD4x Application Note Low Power Operation.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/SCD4x%20Application%20Note%20Low%20Power%20Operation.pdf)
+- [Datasheets and Information/SCD4x Datasheet.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/SCD4x%20Datasheet.pdf)
+- [Datasheets and Information/SFH 2440 L Datasheet.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/SFH%202440%20L%20Datasheet.pdf)
+- [Datasheets and Information/TOGIALED S1615 RGB Datasheet.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/TOGIALED%20S1615%20RGB%20Datasheet.pdf)
+- [Datasheets and Information/WCH CH340K USB UART Datasheet.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/WCH%20CH340K%20USB%20UART%20Datasheet.pdf)
+- [DitroniX.net-Lora-Topology-Overview.pdf](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/DitroniX.net-Lora-Topology-Overview.pdf)
 
 </details>
 
@@ -51,6 +89,65 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (53)</summary>
+
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MIN-1 & ESP32-C3-WROOM-02 BQB Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MIN-1%20%26%20ESP32-C3-WROOM-02%20BQB%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1 ACMA DoC.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20ACMA%20DoC.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1 ANATEL Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20ANATEL%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1 FCC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20FCC%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1 IC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20IC%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1 KCC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20KCC%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1 NCC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20NCC%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1 RSM DoC.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20RSM%20DoC.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1 SIRIM Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20SIRIM%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1 SRRC.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20SRRC.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1 TELEC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20TELEC%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1 Wi-Fi Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20Wi-Fi%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1-CE Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1-CE%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1U CE Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1U%20CE%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1U FCC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1U%20FCC%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1U IC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1U%20IC%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1U KCC Certification.PDF](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1U%20KCC%20Certification.PDF)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1U NCC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1U%20NCC%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1U SRRC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1U%20SRRC%20Certification.pdf)
+- [Certification/AQIX ESP32-C3 Original/ESP32-C3-MINI-1U TELEC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1U%20TELEC%20Certification.pdf)
+- [Certification/E22-900MM22S FCC.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/E22-900MM22S%20FCC.pdf)
+- [Certification/ESP32-C6 Thread V1.3 Interoperability Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6%20Thread%20V1.3%20Interoperability%20Certification.pdf)
+- [Certification/ESP32-C6 Zigbee 3.0 R23 Compliant Platform Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6%20Zigbee%203.0%20R23%20Compliant%20Platform%20Certification.pdf)
+- [Certification/ESP32-C6 modules BQB Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6%20modules%20BQB%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 CE Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1%20CE%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 FCC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1%20FCC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 IC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1%20IC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 NCC .pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1%20NCC%C2%A0.pdf)
+- [Certification/ESP32-C6-MINI-1 RCM Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1%20RCM%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 TELEC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1%20TELEC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 WFA Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1%20WFA%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U CE Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1U%20CE%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U FCC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1U%20FCC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U IC Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6-MINI-1U%20IC%20Certification.pdf)
+- [Certification/ESP32-C6\_Thread\_1.4\_Certificate.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/ESP32-C6_Thread_1.4_Certificate.pdf)
+- [Certification/Sensirion REACH RoHS HalFree CO2 Sensors.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/Sensirion%20REACH%20RoHS%20HalFree%20CO2%20Sensors.pdf)
+- [Certification/Sensirion SCD4 Calibration Certification.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Certification/Sensirion%20SCD4%20Calibration%20Certification.pdf)
+- [Datasheets and Information/AQIX ESP32C6 SDK v1.2603.102 Schematic BLK.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIX%20ESP32C6%20SDK%20v1.2603.102%20Schematic%20BLK.pdf)
+- [Datasheets and Information/AQIX ESP32C6 SDK v1.2603.102 Schematic.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIX%20ESP32C6%20SDK%20v1.2603.102%20Schematic.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/Archived AQIX C3/AQIX ESP32C3 SDK v1.2409.101P Schematic.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/Archived%20AQIX%20C3/AQIX%20ESP32C3%20SDK%20v1.2409.101P%20Schematic.pdf)
+- [Datasheets and Information/Archived AQIX C3/AQIX ESP32‐C3 Pin Mapping.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/Archived%20AQIX%20C3/AQIX%20ESP32%E2%80%90C3%20Pin%20Mapping.pdf)
+- [Datasheets and Information/Archived AQIX C3/Espressif ESP32-C3 Series Datasheet.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/Archived%20AQIX%20C3/Espressif%20ESP32-C3%20Series%20Datasheet.pdf)
+- [Datasheets and Information/Archived AQIX C3/Espressif ESP32-C3-MINI-1 Datasheet.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/Archived%20AQIX%20C3/Espressif%20ESP32-C3-MINI-1%20Datasheet.pdf)
+- [Datasheets and Information/Archived AQIX C3/WCH CH340K USB UART Datasheet.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/Archived%20AQIX%20C3/WCH%20CH340K%20USB%20UART%20Datasheet.pdf)
+- [Datasheets and Information/BME280\_DS001-10 Datasheet.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/BME280_DS001-10%20Datasheet.pdf)
+- [Datasheets and Information/ESP32-C6 Mini 1 Datasheet.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/ESP32-C6%20Mini%201%20Datasheet.pdf)
+- [Datasheets and Information/ESP32-C6 Technical Reference Manual.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/ESP32-C6%20Technical%20Reference%20Manual.pdf)
+- [Datasheets and Information/SCD4x Application Note Low Power Operation.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/SCD4x%20Application%20Note%20Low%20Power%20Operation.pdf)
+- [Datasheets and Information/SCD4x Datasheet.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/SCD4x%20Datasheet.pdf)
+- [Datasheets and Information/SFH 2440 L Datasheet.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/SFH%202440%20L%20Datasheet.pdf)
+- [Datasheets and Information/Sensirion SCD40 SCD41 CO2 Sensor.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/Sensirion%20SCD40%20SCD41%20CO2%20Sensor.pdf)
+- [Datasheets and Information/TOGIALED S1615 RGB Datasheet.pdf](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/TOGIALED%20S1615%20RGB%20Datasheet.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (9)</summary>
 
 - [AQIX Board Underside Solder Pads and Connections](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/wiki/AQIX-Board-Underside-Solder-Pads-and-Connections)
@@ -80,6 +177,28 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (16)</summary>
+
+- [Datasheets and Information/24LC22A 2K VESA E-EDID Serial EEPROM.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/24LC22A%202K%20VESA%20E-EDID%20Serial%20EEPROM.pdf)
+- [Datasheets and Information/AP62600 4V5-18V 6A Datasheet.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/AP62600%204V5-18V%206A%20Datasheet.pdf)
+- [Datasheets and Information/CD4011BMT Datasheet.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/CD4011BMT%20Datasheet.pdf)
+- [Datasheets and Information/DC050-2-5-T Datasheet.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/DC050-2-5-T%20Datasheet.pdf)
+- [Datasheets and Information/DS3231MZ Datasheet.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/DS3231MZ%20Datasheet.pdf)
+- [Datasheets and Information/FMS6501A Datasheet.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/FMS6501A%20Datasheet.pdf)
+- [Datasheets and Information/HDMI Mini 690-019-298-903.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/HDMI%20Mini%20690-019-298-903.pdf)
+- [Datasheets and Information/LMV358M8G Datasheet.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/LMV358M8G%20Datasheet.pdf)
+- [Datasheets and Information/MAX7461 Datasheet.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/MAX7461%20Datasheet.pdf)
+- [Datasheets and Information/Nexperia 74HC1G00GW Datasheet.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/Nexperia%2074HC1G00GW%20Datasheet.pdf)
+- [Datasheets and Information/PCA9306 NXP Datasheet.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/PCA9306%20NXP%20Datasheet.pdf)
+- [Datasheets and Information/PCF8523 Datasheet.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/PCF8523%20Datasheet.pdf)
+- [Datasheets and Information/PI3WVR31310A Datasheet.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/PI3WVR31310A%20Datasheet.pdf)
+- [Datasheets and Information/RCLAMP0544M Datasheet.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/RCLAMP0544M%20Datasheet.pdf)
+- [Datasheets and Information/SN74LVC1G3157DSFR Datasheet.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/SN74LVC1G3157DSFR%20Datasheet.pdf)
+- [Datasheets and Information/TDK ACM2012H-900-2P Datasheet.pdf](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/TDK%20ACM2012H-900-2P%20Datasheet.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (2)</summary>
 
 - [Home](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/wiki)
@@ -99,6 +218,39 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Datasheets and Information/README.md](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/README.md)
 - [DitroniX.net Board Versions and Revisions.txt](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/DitroniX.net%20Board%20Versions%20and%20Revisions.txt)
 - [README.md](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (27)</summary>
+
+- [Certification/ESP-WROOM-32 BQB Certification.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Certification/ESP-WROOM-32%20BQB%20Certification.pdf)
+- [Certification/ESP-WROOM-32 FCC (BT) Certification.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Certification/ESP-WROOM-32%20FCC%20%28BT%29%20Certification.pdf)
+- [Certification/ESP-WROOM-32 FCC (Wi-Fi + BT4.0) Certification.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Certification/ESP-WROOM-32%20FCC%20%28Wi-Fi%20%2B%20BT4.0%29%20Certification.pdf)
+- [Certification/ESP-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Certification/ESP-WROOM-32%20SRRC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 & ESP-WROOM-32 MIC Certification.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Certification/ESP32-WROOM-32%20%26%20ESP-WROOM-32%20MIC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 IC Certification.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Certification/ESP32-WROOM-32%20IC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 NCC Certification.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Certification/ESP32-WROOM-32%20NCC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Certification/ESP32-WROOM-32%20SRRC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32\_Wi-Fi\_Certificate.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Certification/ESP32-WROOM-32_Wi-Fi_Certificate.pdf)
+- [Certification/Espressif Systems ESP32 B2006184 RED Appendix Final.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Certification/Espressif%20Systems%20ESP32%20B2006184%20RED%20Appendix%20Final.pdf)
+- [Certification/Espressif Systems ESP32 B2006184 RED Final.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Certification/Espressif%20Systems%20ESP32%20B2006184%20RED%20Final.pdf)
+- [Datasheets and Information/AMS1117 Datasheet.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/AMS1117%20Datasheet.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/Allegro ACS758LCB High Current Sensor.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/Allegro%20ACS758LCB%20High%20Current%20Sensor.pdf)
+- [Datasheets and Information/CH340 USB UART Interface Datasheet.PDF](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [Datasheets and Information/ESP32-WROOM-32E Datasheet.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/ESP32-WROOM-32E%20Datasheet.pdf)
+- [Datasheets and Information/MCP1703A Datasheet.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/MCP1703A%20Datasheet.pdf)
+- [Datasheets and Information/SCT013-000-100A-50mA.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/SCT013-000-100A-50mA.pdf)
+- [Datasheets and Information/SCT013-005-0-5A-0-1V.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/SCT013-005-0-5A-0-1V.pdf)
+- [Datasheets and Information/SCT013-010-0-10A-0-1V.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/SCT013-010-0-10A-0-1V.pdf)
+- [Datasheets and Information/SCT013-015-0-15A-0-1V.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/SCT013-015-0-15A-0-1V.pdf)
+- [Datasheets and Information/SCT013-020-0-20A-0-1V.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/SCT013-020-0-20A-0-1V.pdf)
+- [Datasheets and Information/SCT013-025-0-25A-0-1V.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/SCT013-025-0-25A-0-1V.pdf)
+- [Datasheets and Information/SCT013-030-0-30A-0-1V.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/SCT013-030-0-30A-0-1V.pdf)
+- [Datasheets and Information/SCT013-050-0-50A-0-1V.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/SCT013-050-0-50A-0-1V.pdf)
+- [Datasheets and Information/SCT013-060-0-60A-0-1V.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/SCT013-060-0-60A-0-1V.pdf)
+- [Datasheets and Information/SCT013-100-100A-1V.pdf](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/blob/main/Datasheets%20and%20Information/SCT013-100-100A-1V.pdf)
 
 </details>
 
@@ -123,6 +275,33 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Datasheets and Information/README.md](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Datasheets%20and%20Information/README.md)
 - [DitroniX.net Board Versions and Revisions.txt](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/DitroniX.net%20Board%20Versions%20and%20Revisions.txt)
 - [README.md](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (21)</summary>
+
+- [Certification/19AC095LP\_深圳市安信可 (電信管制射頻器材型式認證證明)(Ver.04) r3.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Certification/19AC095LP_%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%AE%89%E4%BF%A1%E5%8F%AF%20%28%E9%9B%BB%E4%BF%A1%E7%AE%A1%E5%88%B6%E5%B0%84%E9%A0%BB%E5%99%A8%E6%9D%90%E5%9E%8B%E5%BC%8F%E8%AA%8D%E8%AD%89%E8%AD%89%E6%98%8E%29%28Ver.04%29%20r3.pdf)
+- [Certification/Certificado de Homologação Anatel ESP-12F.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Certification/Certificado%20de%20Homologa%C3%A7%C3%A3o%20Anatel%20ESP-12F.pdf)
+- [Certification/ESP-12F SRRC.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Certification/ESP-12F%20SRRC.pdf)
+- [Certification/ESP-12F\_CE.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Certification/ESP-12F_CE.pdf)
+- [Certification/ESP-12F\_FCC.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Certification/ESP-12F_FCC.pdf)
+- [Certification/ESP-12F\_IC.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Certification/ESP-12F_IC.pdf)
+- [Certification/ESP-12F\_RoHS\_Declarations.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Certification/ESP-12F_RoHS_Declarations.pdf)
+- [Certification/ESP-12S\_CE.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Certification/ESP-12S_CE.pdf)
+- [Certification/ESP-12S\_FCC.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Certification/ESP-12S_FCC.pdf)
+- [Certification/ESP-12S\_SRRC.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Certification/ESP-12S_SRRC.pdf)
+- [Certification/ESP8266EX Alibaba Cloud IoT Technical Certification.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Certification/ESP8266EX%20Alibaba%20Cloud%20IoT%20Technical%20Certification.pdf)
+- [Certification/SHEB32\_JP\_Cert.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Certification/SHEB32_JP_Cert.pdf)
+- [Certification/\[ESP-12F\]\_필증.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Certification/%5BESP-12F%5D_%ED%95%84%EC%A6%9D.pdf)
+- [Datasheets and Information/Ai-Thinker ESP-12S Datasheet.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Datasheets%20and%20Information/Ai-Thinker%20ESP-12S%20Datasheet.pdf)
+- [Datasheets and Information/BME280\_DS001-10 Datasheet.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Datasheets%20and%20Information/BME280_DS001-10%20Datasheet.pdf)
+- [Datasheets and Information/CH340 USB UART Interface Datasheet.PDF](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Datasheets%20and%20Information/CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [Datasheets and Information/CWX3 ESP32C3 SDK v1.2409.101P Schematic.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Datasheets%20and%20Information/CWX3%20ESP32C3%20SDK%20v1.2409.101P%20Schematic.pdf)
+- [Datasheets and Information/CWX3 ESP32‐C3 Pin Mapping.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Datasheets%20and%20Information/CWX3%20ESP32%E2%80%90C3%20Pin%20Mapping.pdf)
+- [Datasheets and Information/MCP1703A Datasheet.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Datasheets%20and%20Information/MCP1703A%20Datasheet.pdf)
+- [Datasheets and Information/NLAST4599-D Digital Switch Datasheet.PDF](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Datasheets%20and%20Information/NLAST4599-D%20Digital%20Switch%20Datasheet.PDF)
+- [Datasheets and Information/SFH 2440 L Datasheet.pdf](https://github.com/DitroniX/CWX-Compact-Weather-Station/blob/main/Datasheets%20and%20Information/SFH%202440%20L%20Datasheet.pdf)
 
 </details>
 
@@ -162,6 +341,16 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (4)</summary>
+
+- [Datasheets and Information/Display User Panel VG-GR34 1.2604.101 Schematic BLK.pdf](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic%20BLK.pdf)
+- [Datasheets and Information/Display User Panel VG-GR34 1.2604.101 Schematic.pdf](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic.pdf)
+- [Datasheets and Information/Display User Panel VG-GR35 1.2604.103 BLK.pdf](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20VG-GR35%201.2604.103%20BLK.pdf)
+- [Datasheets and Information/Display User Panel VG-GR35 1.2604.103.pdf](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20VG-GR35%201.2604.103.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (6)</summary>
 
 - [Display Board Pin Mapping](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/wiki/Display-Board-Pin-Mapping)
@@ -183,6 +372,19 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Compare Mains Power Energy Monitors.md](https://github.com/DitroniX/DitroniX/blob/main/Compare%20Mains%20Power%20Energy%20Monitors.md)
 - [README.md](https://github.com/DitroniX/DitroniX/blob/main/README.md)
 - [\_Footer.md](https://github.com/DitroniX/DitroniX/blob/main/_Footer.md)
+
+</details>
+
+<details>
+<summary>PDFs (7)</summary>
+
+- [Files/DitroniX Mains Power IoT Energy Monitor Comparison.pdf](https://github.com/DitroniX/DitroniX/blob/main/Files/DitroniX%20Mains%20Power%20IoT%20Energy%20Monitor%20Comparison.pdf)
+- [Files/DitroniX.net AQIX Air Quality CO2  and CWX Weather Monitors Overview.pdf](https://github.com/DitroniX/DitroniX/blob/main/Files/DitroniX.net%20AQIX%20Air%20Quality%20CO2%20%20and%20CWX%20Weather%20Monitors%20Overview.pdf)
+- [Files/DitroniX.net Lora Topology Overview.pdf](https://github.com/DitroniX/DitroniX/blob/main/Files/DitroniX.net%20Lora%20Topology%20Overview.pdf)
+- [Files/DitroniX.net Power Energy Monitor Boards SDK Overview.pdf](https://github.com/DitroniX/DitroniX/blob/main/Files/DitroniX.net%20Power%20Energy%20Monitor%20Boards%20SDK%20Overview.pdf)
+- [Files/DitroniX.net STEM Energy Monitors SDK Board Options.pdf](https://github.com/DitroniX/DitroniX/blob/main/Files/DitroniX.net%20STEM%20Energy%20Monitors%20SDK%20Board%20Options.pdf)
+- [Files/ESPuno Pi Zero - Information Overview.pdf](https://github.com/DitroniX/DitroniX/blob/main/Files/ESPuno%20Pi%20Zero%20-%20Information%20Overview.pdf)
+- [Files/Non\_intrusive\_load\_monitoring\_using\_high\_frequency\_measurements\_and\_machine\_learning.pdf](https://github.com/DitroniX/DitroniX/blob/main/Files/Non_intrusive_load_monitoring_using_high_frequency_measurements_and_machine_learning.pdf)
 
 </details>
 
@@ -225,6 +427,25 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (13)</summary>
+
+- [Files/Applications/eagle-cad-4.0-eagle-4.09r2/eagle-cad-4.0-eagle-4.09r2/tutorial-eng.pdf](https://github.com/DitroniX/Eagle/blob/main/Files/Applications/eagle-cad-4.0-eagle-4.09r2/eagle-cad-4.0-eagle-4.09r2/tutorial-eng.pdf)
+- [Files/Applications/eagle-cad-4.0-eagle-4.09r2/eagle-cad-4.0-eagle-4.09r2/tutorial-ger.pdf](https://github.com/DitroniX/Eagle/blob/main/Files/Applications/eagle-cad-4.0-eagle-4.09r2/eagle-cad-4.0-eagle-4.09r2/tutorial-ger.pdf)
+- [Files/Applications/eagle-cad-4.09r2-eagle-4.09r2/eagle-cad-4.09r2-eagle-4.09r2/tutorial-eng.pdf](https://github.com/DitroniX/Eagle/blob/main/Files/Applications/eagle-cad-4.09r2-eagle-4.09r2/eagle-cad-4.09r2-eagle-4.09r2/tutorial-eng.pdf)
+- [Files/Applications/eagle-cad-4.09r2-eagle-4.09r2/eagle-cad-4.09r2-eagle-4.09r2/tutorial-ger.pdf](https://github.com/DitroniX/Eagle/blob/main/Files/Applications/eagle-cad-4.09r2-eagle-4.09r2/eagle-cad-4.09r2-eagle-4.09r2/tutorial-ger.pdf)
+- [Files/Applications/eagle-cad-4.16r2-eagle-4.16r2/eagle-cad-4.16r2-eagle-4.16r2/manual-eng.pdf](https://github.com/DitroniX/Eagle/blob/main/Files/Applications/eagle-cad-4.16r2-eagle-4.16r2/eagle-cad-4.16r2-eagle-4.16r2/manual-eng.pdf)
+- [Files/Applications/eagle-cad-4.16r2-eagle-4.16r2/eagle-cad-4.16r2-eagle-4.16r2/manual-ger.pdf](https://github.com/DitroniX/Eagle/blob/main/Files/Applications/eagle-cad-4.16r2-eagle-4.16r2/eagle-cad-4.16r2-eagle-4.16r2/manual-ger.pdf)
+- [Files/Applications/eagle-cad-4.16r2-eagle-4.16r2/eagle-cad-4.16r2-eagle-4.16r2/tutorial-eng.pdf](https://github.com/DitroniX/Eagle/blob/main/Files/Applications/eagle-cad-4.16r2-eagle-4.16r2/eagle-cad-4.16r2-eagle-4.16r2/tutorial-eng.pdf)
+- [Files/Applications/eagle-cad-4.16r2-eagle-4.16r2/eagle-cad-4.16r2-eagle-4.16r2/tutorial-ger.pdf](https://github.com/DitroniX/Eagle/blob/main/Files/Applications/eagle-cad-4.16r2-eagle-4.16r2/eagle-cad-4.16r2-eagle-4.16r2/tutorial-ger.pdf)
+- [Files/Applications/eagle-cad-5.12-eagle-5.12.0/eagle-cad-5.12-eagle-5.12.0/elektro-tutorial.pdf](https://github.com/DitroniX/Eagle/blob/main/Files/Applications/eagle-cad-5.12-eagle-5.12.0/eagle-cad-5.12-eagle-5.12.0/elektro-tutorial.pdf)
+- [Files/Applications/eagle-cad-6.6-eagle-6.6.0/eagle-cad-6.6-eagle-6.6.0/elektro-tutorial.pdf](https://github.com/DitroniX/Eagle/blob/main/Files/Applications/eagle-cad-6.6-eagle-6.6.0/eagle-cad-6.6-eagle-6.6.0/elektro-tutorial.pdf)
+- [Files/Applications/eagle-cad-7.0-eagle-7.0.0/eagle-cad-7.0-eagle-7.0.0/elektro-tutorial.pdf](https://github.com/DitroniX/Eagle/blob/main/Files/Applications/eagle-cad-7.0-eagle-7.0.0/eagle-cad-7.0-eagle-7.0.0/elektro-tutorial.pdf)
+- [Files/Applications/eagle-cad-7.1-eagle-7.1.0/eagle-cad-7.1-eagle-7.1.0/elektro-tutorial.pdf](https://github.com/DitroniX/Eagle/blob/main/Files/Applications/eagle-cad-7.1-eagle-7.1.0/eagle-cad-7.1-eagle-7.1.0/elektro-tutorial.pdf)
+- [Files/Applications/eagle-cad-7.7-eagle-7.7.0/elektro-tutorial.pdf](https://github.com/DitroniX/Eagle/blob/main/Files/Applications/eagle-cad-7.7-eagle-7.7.0/elektro-tutorial.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (7)</summary>
 
 - [Adding Sheets](https://github.com/DitroniX/Eagle/wiki/Adding-Sheets)
@@ -249,6 +470,43 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Datasheets and Information/README.md](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/README.md)
 - [DitroniX.net Board Versions and Revisions.txt](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/DitroniX.net%20Board%20Versions%20and%20Revisions.txt)
 - [README.md](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (31)</summary>
+
+- [Certification/ESP-WROOM-32 BQB Certification.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Certification/ESP-WROOM-32%20BQB%20Certification.pdf)
+- [Certification/ESP-WROOM-32 FCC (BT) Certification.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Certification/ESP-WROOM-32%20FCC%20%28BT%29%20Certification.pdf)
+- [Certification/ESP-WROOM-32 FCC (Wi-Fi + BT4.0) Certification.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Certification/ESP-WROOM-32%20FCC%20%28Wi-Fi%20%2B%20BT4.0%29%20Certification.pdf)
+- [Certification/ESP-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Certification/ESP-WROOM-32%20SRRC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 & ESP-WROOM-32 MIC Certification.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Certification/ESP32-WROOM-32%20%26%20ESP-WROOM-32%20MIC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 IC Certification.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Certification/ESP32-WROOM-32%20IC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 NCC Certification.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Certification/ESP32-WROOM-32%20NCC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Certification/ESP32-WROOM-32%20SRRC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32\_Wi-Fi\_Certificate.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Certification/ESP32-WROOM-32_Wi-Fi_Certificate.pdf)
+- [Certification/Espressif Systems ESP32 B2006184 RED Appendix Final.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Certification/Espressif%20Systems%20ESP32%20B2006184%20RED%20Appendix%20Final.pdf)
+- [Certification/Espressif Systems ESP32 B2006184 RED Final.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Certification/Espressif%20Systems%20ESP32%20B2006184%20RED%20Final.pdf)
+- [Datasheets and Information/AMS1117 Datasheet.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/AMS1117%20Datasheet.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/Allegro ACS758LCB High Current Sensor.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/Allegro%20ACS758LCB%20High%20Current%20Sensor.pdf)
+- [Datasheets and Information/CH340 USB UART Interface Datasheet.PDF](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [Datasheets and Information/G6K-2F-Y DC5 SMT Relay Datasheet.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/G6K-2F-Y%20DC5%20SMT%20Relay%20Datasheet.pdf)
+- [Datasheets and Information/MAX3232 Datasheet.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/MAX3232%20Datasheet.pdf)
+- [Datasheets and Information/MAX485-MAX1487-MAX491 Datasheet.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/MAX485-MAX1487-MAX491%20Datasheet.pdf)
+- [Datasheets and Information/MCP1703A Datasheet.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/MCP1703A%20Datasheet.pdf)
+- [Datasheets and Information/SCT013-000-100A-50mA.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/SCT013-000-100A-50mA.pdf)
+- [Datasheets and Information/SCT013-005-0-5A-0-1V.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/SCT013-005-0-5A-0-1V.pdf)
+- [Datasheets and Information/SCT013-010-0-10A-0-1V.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/SCT013-010-0-10A-0-1V.pdf)
+- [Datasheets and Information/SCT013-015-0-15A-0-1V.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/SCT013-015-0-15A-0-1V.pdf)
+- [Datasheets and Information/SCT013-020-0-20A-0-1V.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/SCT013-020-0-20A-0-1V.pdf)
+- [Datasheets and Information/SCT013-025-0-25A-0-1V.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/SCT013-025-0-25A-0-1V.pdf)
+- [Datasheets and Information/SCT013-030-0-30A-0-1V.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/SCT013-030-0-30A-0-1V.pdf)
+- [Datasheets and Information/SCT013-050-0-50A-0-1V.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/SCT013-050-0-50A-0-1V.pdf)
+- [Datasheets and Information/SCT013-060-0-60A-0-1V.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/SCT013-060-0-60A-0-1V.pdf)
+- [Datasheets and Information/SCT013-100-100A-1V.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/SCT013-100-100A-1V.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Datasheet.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Test Report.pdf](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Test%20Report.pdf)
 
 </details>
 
@@ -281,6 +539,67 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Datasheets and Information/README.md](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/README.md)
 - [Datasheets and Information/Transformer Info.txt](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Transformer%20Info.txt)
 - [README.md](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (55)</summary>
+
+- [Certification/Certificate-CE-W5500-EVB-Pico.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/Certificate-CE-W5500-EVB-Pico.pdf)
+- [Certification/Certificate-CE-W5500-EVB-Pico2.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/Certificate-CE-W5500-EVB-Pico2.pdf)
+- [Certification/Critical Safety Certification.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/Critical%20Safety%20Certification.pdf)
+- [Certification/EPEM E32 DoC 2025.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/EPEM%20E32%20DoC%202025.pdf)
+- [Certification/EPEM E36 DoC 2025.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/EPEM%20E36%20DoC%202025.pdf)
+- [Certification/ESP32-C6 Zigbee 3.0 R23 Compliant Platform Certification.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/ESP32-C6%20Zigbee%203.0%20R23%20Compliant%20Platform%20Certification.pdf)
+- [Certification/ESP32-C6 modules BQB Certification.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/ESP32-C6%20modules%20BQB%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 ANATEL Certification.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/ESP32-C6-MINI-1%20ANATEL%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 CE Certification.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/ESP32-C6-MINI-1%20CE%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 RCM Certification.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/ESP32-C6-MINI-1%20RCM%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U CE Certification.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/ESP32-C6-MINI-1U%20CE%20Certification.pdf)
+- [Certification/ESP32-C6\_Thread\_1.4\_Certificate.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/ESP32-C6_Thread_1.4_Certificate.pdf)
+- [Certification/EU Declaration of Conformity for Espressif Modules and Development Boards.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/EU%20Declaration%20of%20Conformity%20for%20Espressif%20Modules%20and%20Development%20Boards.pdf)
+- [Certification/Environmental Compliance Declaration for Espressif Products.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/Environmental%20Compliance%20Declaration%20for%20Espressif%20Products.pdf)
+- [Certification/KC Cert for ESP32-C6-MINI-1\_2025.9.10.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/KC%20Cert%20for%20ESP32-C6-MINI-1_2025.9.10.pdf)
+- [Certification/Microchip\_REACH\_Statement.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/Microchip_REACH_Statement.pdf)
+- [Certification/Microchip\_RoHS\_Certificate.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/Microchip_RoHS_Certificate.pdf)
+- [Certification/WIZnet\_RoHS\_Statement.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/WIZnet_RoHS_Statement.pdf)
+- [Certification/\_CCAF25Y10610T3.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Certification/_CCAF25Y10610T3.pdf)
+- [Datasheets and Information/AP63203WU-7 3v3 2A 32V Datasheet.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AP63203WU-7%203v3%202A%2032V%20Datasheet.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/Atmel M90E36A Datasheet (Annotated).pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel%20M90E36A%20Datasheet%20%28Annotated%29.pdf)
+- [Datasheets and Information/Atmel-46004-SE-M90E36A-Datasheet.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46004-SE-M90E36A-Datasheet.pdf)
+- [Datasheets and Information/Atmel-46103-SE-M90E32AS-ApplicationNote.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46103-SE-M90E32AS-ApplicationNote.pdf)
+- [Datasheets and Information/Atmel-46104-SE-M90E36A- ApplicationNote .pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46104-SE-M90E36A-%20ApplicationNote%20.pdf)
+- [Datasheets and Information/Chipanalog CS485xx Datasheet Version1.03en.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Chipanalog%20CS485xx%20Datasheet%20Version1.03en.pdf)
+- [Datasheets and Information/DS3231 Datasheet.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DS3231%20Datasheet.pdf)
+- [Datasheets and Information/EPEM AC Input.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20AC%20Input.pdf)
+- [Datasheets and Information/EPEM ESP32-C6 ATM90E32 1.2509.104 Schematic.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20ESP32-C6%20ATM90E32%201.2509.104%20Schematic.pdf)
+- [Datasheets and Information/EPEM ESP32-C6 ATM90E36 1.2509.103 Schematic.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20ESP32-C6%20ATM90E36%201.2509.103%20Schematic.pdf)
+- [Datasheets and Information/ESP32-C6 Mini 1 Datasheet.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/ESP32-C6%20Mini%201%20Datasheet.pdf)
+- [Datasheets and Information/ESP32-C6 Technical Reference Manual.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/ESP32-C6%20Technical%20Reference%20Manual.pdf)
+- [Datasheets and Information/GreenBrook DAT01A Transformer.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GreenBrook%20DAT01A%20Transformer.pdf)
+- [Datasheets and Information/Microchip Platform Energy Monitors.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Microchip%20Platform%20Energy%20Monitors.pdf)
+- [Datasheets and Information/Microchip-ATM90E3x Brochure.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Microchip-ATM90E3x%20Brochure.pdf)
+- [Datasheets and Information/Non\_intrusive\_load\_monitoring\_using\_high\_frequency\_measurements\_and\_machine\_learning.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Non_intrusive_load_monitoring_using_high_frequency_measurements_and_machine_learning.pdf)
+- [Datasheets and Information/OPCT16AL Datasheet.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/OPCT16AL%20Datasheet.pdf)
+- [Datasheets and Information/PA320xNL\_Series\_DS.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PA320xNL_Series_DS.pdf)
+- [Datasheets and Information/Rogowski MRC 16 24 36 Datasheet.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Rogowski%20MRC%2016%2024%2036%20Datasheet.pdf)
+- [Datasheets and Information/SCT013-000-100A-50mA.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-000-100A-50mA.pdf)
+- [Datasheets and Information/SCT013-005-0-5A-0-1V.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-005-0-5A-0-1V.pdf)
+- [Datasheets and Information/SCT013-010-0-10A-0-1V.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-010-0-10A-0-1V.pdf)
+- [Datasheets and Information/SCT013-015-0-15A-0-1V.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-015-0-15A-0-1V.pdf)
+- [Datasheets and Information/SCT013-020-0-20A-0-1V.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-020-0-20A-0-1V.pdf)
+- [Datasheets and Information/SCT013-025-0-25A-0-1V.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-025-0-25A-0-1V.pdf)
+- [Datasheets and Information/SCT013-030-0-30A-0-1V.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-030-0-30A-0-1V.pdf)
+- [Datasheets and Information/SCT013-050-0-50A-0-1V.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-050-0-50A-0-1V.pdf)
+- [Datasheets and Information/SCT013-060-0-60A-0-1V.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-060-0-60A-0-1V.pdf)
+- [Datasheets and Information/SCT013-100-100A-1V.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-100-100A-1V.pdf)
+- [Datasheets and Information/TMP102 Datasheet.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/TMP102%20Datasheet.pdf)
+- [Datasheets and Information/TMP102AIDRLT Digital Temperature Sensor.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/TMP102AIDRLT%20Digital%20Temperature%20Sensor.pdf)
+- [Datasheets and Information/W5500 Datasheet v1.10.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/W5500%20Datasheet%20v1.10.pdf)
+- [Datasheets and Information/XBLW 24C64BN-XBLW EEPROM Datasheet.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/XBLW%2024C64BN-XBLW%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Datasheet.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Test Report.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Test%20Report.pdf)
 
 </details>
 
@@ -328,6 +647,15 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (3)</summary>
+
+- [Datasheets and Information/DitroniX.net Lora Topology Overview.pdf](https://github.com/DitroniX/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/blob/main/Datasheets%20and%20Information/DitroniX.net%20Lora%20Topology%20Overview.pdf)
+- [Datasheets and Information/DitroniX.net-Lora-Topology-Overview.pdf](https://github.com/DitroniX/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/blob/main/Datasheets%20and%20Information/DitroniX.net-Lora-Topology-Overview.pdf)
+- [DitroniX.net-Lora-Topology-Overview.pdf](https://github.com/DitroniX/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/blob/main/DitroniX.net-Lora-Topology-Overview.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (1)</summary>
 
 - [Home](https://github.com/DitroniX/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/wiki)
@@ -347,6 +675,52 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Code/README.md](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Code/README.md)
 - [Datasheets and Information/README.md](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/README.md)
 - [README.md](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (40)</summary>
+
+- [Certification/Critical Safety Certification.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/Critical%20Safety%20Certification.pdf)
+- [Certification/E22-900M22S FCC.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/E22-900M22S%20FCC.pdf)
+- [Certification/E22-900M22S-CE-Report EN300220+Appendix.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/E22-900M22S-CE-Report%20EN300220%2BAppendix.pdf)
+- [Certification/E22-900M22S-CE-Report-EN 62368-1.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/E22-900M22S-CE-Report-EN%2062368-1.pdf)
+- [Certification/E22-900M22S-CE-Report-EN301 489.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/E22-900M22S-CE-Report-EN301%20489.pdf)
+- [Certification/E22-900M22S-CE-Report-Ebyte-EN62311.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/E22-900M22S-CE-Report-Ebyte-EN62311.pdf)
+- [Certification/E22-900M22S-CE.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/E22-900M22S-CE.pdf)
+- [Certification/ESP32-C6 Thread V1.3 Interoperability Certification.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/ESP32-C6%20Thread%20V1.3%20Interoperability%20Certification.pdf)
+- [Certification/ESP32-C6 Zigbee 3.0 R23 Compliant Platform Certification.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/ESP32-C6%20Zigbee%203.0%20R23%20Compliant%20Platform%20Certification.pdf)
+- [Certification/ESP32-C6 modules BQB Certification.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/ESP32-C6%20modules%20BQB%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 CE Certification.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/ESP32-C6-MINI-1%20CE%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 FCC Certification.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/ESP32-C6-MINI-1%20FCC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 IC Certification.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/ESP32-C6-MINI-1%20IC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 NCC .pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/ESP32-C6-MINI-1%20NCC%C2%A0.pdf)
+- [Certification/ESP32-C6-MINI-1 RCM Certification.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/ESP32-C6-MINI-1%20RCM%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 TELEC Certification.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/ESP32-C6-MINI-1%20TELEC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 WFA Certification.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/ESP32-C6-MINI-1%20WFA%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U CE Certification.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/ESP32-C6-MINI-1U%20CE%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U FCC Certification.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/ESP32-C6-MINI-1U%20FCC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U IC Certification.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/ESP32-C6-MINI-1U%20IC%20Certification.pdf)
+- [Certification/ESP32-C6\_Thread\_1.4\_Certificate.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/ESP32-C6_Thread_1.4_Certificate.pdf)
+- [Certification/Environmental Compliance Declaration for Espressif Products.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Certification/Environmental%20Compliance%20Declaration%20for%20Espressif%20Products.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/Chipanalog CS48520D Datasheet.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/Chipanalog%20CS48520D%20Datasheet.pdf)
+- [Datasheets and Information/E22-900M22S\_UserManual\_EN\_v1.4.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/E22-900M22S_UserManual_EN_v1.4.pdf)
+- [Datasheets and Information/ESP32-C6 Mini 1 Datasheet.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESP32-C6%20Mini%201%20Datasheet.pdf)
+- [Datasheets and Information/ESP32-C6 Technical Reference Manual.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESP32-C6%20Technical%20Reference%20Manual.pdf)
+- [Datasheets and Information/ESPKite ESP32C6 E22-400M22S SX1268 1.2605.102 BLK.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20ESP32C6%20E22-400M22S%20SX1268%201.2605.102%20BLK.pdf)
+- [Datasheets and Information/ESPKite ESP32C6 E22-400M22S SX1268 1.2605.102.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20ESP32C6%20E22-400M22S%20SX1268%201.2605.102.pdf)
+- [Datasheets and Information/ESPKite ESP32C6 E22-400M22S SX1268 1.2606.104 Schematic BK.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20ESP32C6%20E22-400M22S%20SX1268%201.2606.104%20Schematic%20BK.pdf)
+- [Datasheets and Information/ESPKite ESP32C6 E22-400M22S SX1268 1.2606.104 Schematic.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20ESP32C6%20E22-400M22S%20SX1268%201.2606.104%20Schematic.pdf)
+- [Datasheets and Information/ESPKite ESP32C6 E22-900M22S SX1262 1.2605.102 Schematic BLK.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20ESP32C6%20E22-900M22S%20SX1262%201.2605.102%20Schematic%20BLK.pdf)
+- [Datasheets and Information/ESPKite ESP32C6 E22-900M22S SX1262 1.2605.102.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20ESP32C6%20E22-900M22S%20SX1262%201.2605.102.pdf)
+- [Datasheets and Information/ESPKite ESP32C6 E22-900M22S SX1262 1.2606.104 Schematic BK.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20ESP32C6%20E22-900M22S%20SX1262%201.2606.104%20Schematic%20BK.pdf)
+- [Datasheets and Information/ESPKite ESP32C6 E22-900M22S SX1262 1.2606.104 Schematic.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20ESP32C6%20E22-900M22S%20SX1262%201.2606.104%20Schematic.pdf)
+- [Datasheets and Information/P24C64C EEPROM Datasheet.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/P24C64C%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/SSP9481 HV SMPS Buck Datasheet.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/SSP9481%20HV%20SMPS%20Buck%20Datasheet.pdf)
+- [Datasheets and Information/TMP102 Temperature Sensor Datasheet.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/TMP102%20Temperature%20Sensor%20Datasheet.pdf)
+- [Datasheets and Information/TMP102AIDRLT Digital Temperature Sensor.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/TMP102AIDRLT%20Digital%20Temperature%20Sensor.pdf)
+- [Datasheets and Information/VG-P41F DIN Label - ESPKite - User Labels.pdf](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/VG-P41F%20DIN%20Label%20-%20ESPKite%20-%20User%20Labels.pdf)
 
 </details>
 
@@ -380,6 +754,57 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Code/README.md](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Code/README.md)
 - [Datasheets and Information/README.md](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/README.md)
 - [README.md](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (45)</summary>
+
+- [Certification/Critical Safety Certification.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/Critical%20Safety%20Certification.pdf)
+- [Certification/E22-900M22S FCC.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/E22-900M22S%20FCC.pdf)
+- [Certification/E22-900M22S-CE-Report EN300220+Appendix.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/E22-900M22S-CE-Report%20EN300220%2BAppendix.pdf)
+- [Certification/E22-900M22S-CE-Report-EN 62368-1.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/E22-900M22S-CE-Report-EN%2062368-1.pdf)
+- [Certification/E22-900M22S-CE-Report-EN301 489.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/E22-900M22S-CE-Report-EN301%20489.pdf)
+- [Certification/E22-900M22S-CE-Report-Ebyte-EN62311.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/E22-900M22S-CE-Report-Ebyte-EN62311.pdf)
+- [Certification/E22-900M22S-CE.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/E22-900M22S-CE.pdf)
+- [Certification/ESP32-C6 Thread V1.3 Interoperability Certification.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/ESP32-C6%20Thread%20V1.3%20Interoperability%20Certification.pdf)
+- [Certification/ESP32-C6 Zigbee 3.0 R23 Compliant Platform Certification.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/ESP32-C6%20Zigbee%203.0%20R23%20Compliant%20Platform%20Certification.pdf)
+- [Certification/ESP32-C6 modules BQB Certification.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/ESP32-C6%20modules%20BQB%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 CE Certification.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/ESP32-C6-MINI-1%20CE%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 FCC Certification.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/ESP32-C6-MINI-1%20FCC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 IC Certification.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/ESP32-C6-MINI-1%20IC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 NCC .pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/ESP32-C6-MINI-1%20NCC%C2%A0.pdf)
+- [Certification/ESP32-C6-MINI-1 RCM Certification.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/ESP32-C6-MINI-1%20RCM%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 TELEC Certification.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/ESP32-C6-MINI-1%20TELEC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 WFA Certification.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/ESP32-C6-MINI-1%20WFA%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U CE Certification.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/ESP32-C6-MINI-1U%20CE%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U FCC Certification.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/ESP32-C6-MINI-1U%20FCC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U IC Certification.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/ESP32-C6-MINI-1U%20IC%20Certification.pdf)
+- [Certification/ESP32-C6\_Thread\_1.4\_Certificate.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/ESP32-C6_Thread_1.4_Certificate.pdf)
+- [Certification/Environmental Compliance Declaration for Espressif Products.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Certification/Environmental%20Compliance%20Declaration%20for%20Espressif%20Products.pdf)
+- [Datasheets and Information/ADS1115 16Bit ADC Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ADS1115%2016Bit%20ADC%20Datasheet.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/CAIS2092x RS485 ISO Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/CAIS2092x%20RS485%20ISO%20Datasheet.pdf)
+- [Datasheets and Information/Chipanalog CS48520D Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/Chipanalog%20CS48520D%20Datasheet.pdf)
+- [Datasheets and Information/DS3231SN Accurate RTC Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/DS3231SN%20Accurate%20RTC%20Datasheet.pdf)
+- [Datasheets and Information/DitroniX.net Lora Topology Overview.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/DitroniX.net%20Lora%20Topology%20Overview.pdf)
+- [Datasheets and Information/DitroniX.net-Lora-Topology-Overview.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/DitroniX.net-Lora-Topology-Overview.pdf)
+- [Datasheets and Information/E22-900M22S\_UserManual\_EN\_v1.4.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/E22-900M22S_UserManual_EN_v1.4.pdf)
+- [Datasheets and Information/ESP32-C6 Mini 1 Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESP32-C6%20Mini%201%20Datasheet.pdf)
+- [Datasheets and Information/ESP32-C6 Technical Reference Manual.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESP32-C6%20Technical%20Reference%20Manual.pdf)
+- [Datasheets and Information/ESPKnack ESP32-C6 SX1262 SDK 1.2604.105 Schematic BLK.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20ESP32-C6%20SX1262%20SDK%201.2604.105%20Schematic%20BLK.pdf)
+- [Datasheets and Information/ESPKnack ESP32-C6 SX1262 SDK 1.2604.105 Schematic.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20ESP32-C6%20SX1262%20SDK%201.2604.105%20Schematic.pdf)
+- [Datasheets and Information/HCNR200-500E Linear Opto Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/HCNR200-500E%20Linear%20Opto%20Datasheet.pdf)
+- [Datasheets and Information/LMV321A OpAmp Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/LMV321A%20OpAmp%20Datasheet.pdf)
+- [Datasheets and Information/P24C64C EEPROM Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/P24C64C%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/PC817C Opto Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/PC817C%20Opto%20Datasheet.pdf)
+- [Datasheets and Information/SSP9481 HV SMPS Buck Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/SSP9481%20HV%20SMPS%20Buck%20Datasheet.pdf)
+- [Datasheets and Information/SX1308 SMPS Boost Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/SX1308%20SMPS%20Boost%20Datasheet.pdf)
+- [Datasheets and Information/TCA6408A 8bit GPIO Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/TCA6408A%208bit%20GPIO%20Datasheet.pdf)
+- [Datasheets and Information/TMP102 Temperature Sensor Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/TMP102%20Temperature%20Sensor%20Datasheet.pdf)
+- [Datasheets and Information/TMP102AIDRLT Digital Temperature Sensor.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/TMP102AIDRLT%20Digital%20Temperature%20Sensor.pdf)
+- [Datasheets and Information/WS2811 Datasheet.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/WS2811%20Datasheet.pdf)
+- [DitroniX.net-Lora-Topology-Overview.pdf](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/DitroniX.net-Lora-Topology-Overview.pdf)
 
 </details>
 
@@ -439,6 +864,42 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Code/README.md](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Code/README.md)
 - [Datasheets and Information/README.md](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/README.md)
 - [README.md](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (30)</summary>
+
+- [Certification/E22-900MM22S FCC.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/E22-900MM22S%20FCC.pdf)
+- [Certification/ESP32-C6 Thread V1.3 Interoperability Certification.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/ESP32-C6%20Thread%20V1.3%20Interoperability%20Certification.pdf)
+- [Certification/ESP32-C6 Zigbee 3.0 R23 Compliant Platform Certification.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/ESP32-C6%20Zigbee%203.0%20R23%20Compliant%20Platform%20Certification.pdf)
+- [Certification/ESP32-C6 modules BQB Certification.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/ESP32-C6%20modules%20BQB%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 CE Certification.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/ESP32-C6-MINI-1%20CE%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 FCC Certification.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/ESP32-C6-MINI-1%20FCC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 IC Certification.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/ESP32-C6-MINI-1%20IC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 NCC .pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/ESP32-C6-MINI-1%20NCC%C2%A0.pdf)
+- [Certification/ESP32-C6-MINI-1 RCM Certification.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/ESP32-C6-MINI-1%20RCM%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 TELEC Certification.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/ESP32-C6-MINI-1%20TELEC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 WFA Certification.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/ESP32-C6-MINI-1%20WFA%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U CE Certification.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/ESP32-C6-MINI-1U%20CE%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U FCC Certification.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/ESP32-C6-MINI-1U%20FCC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U IC Certification.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/ESP32-C6-MINI-1U%20IC%20Certification.pdf)
+- [Certification/ESP32-C6\_Thread\_1.4\_Certificate.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Certification/ESP32-C6_Thread_1.4_Certificate.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/ATGM336 Series Datasheet EN.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/ATGM336%20Series%20Datasheet%20EN.pdf)
+- [Datasheets and Information/Chipanalog CS48520D Datasheet.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/Chipanalog%20CS48520D%20Datasheet.pdf)
+- [Datasheets and Information/DitroniX.net Lora Topology Overview.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/DitroniX.net%20Lora%20Topology%20Overview.pdf)
+- [Datasheets and Information/DitroniX.net-Lora-Topology-Overview.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/DitroniX.net-Lora-Topology-Overview.pdf)
+- [Datasheets and Information/E22-900M22S\_UserManual\_EN\_v1.4.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/E22-900M22S_UserManual_EN_v1.4.pdf)
+- [Datasheets and Information/E22-900MM22S Datasheet.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/E22-900MM22S%20Datasheet.pdf)
+- [Datasheets and Information/ESP32-C6 Mini 1 Datasheet.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/ESP32-C6%20Mini%201%20Datasheet.pdf)
+- [Datasheets and Information/ESP32-C6 Technical Reference Manual.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/ESP32-C6%20Technical%20Reference%20Manual.pdf)
+- [Datasheets and Information/ESPRanger ESP32-C6 Production 1.2512.104 Schematic.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/ESPRanger%20ESP32-C6%20Production%201.2512.104%20Schematic.pdf)
+- [Datasheets and Information/LSM6DSL AN5040 Application Note.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/LSM6DSL%20AN5040%20Application%20Note.pdf)
+- [Datasheets and Information/LSM6DSL Datasheet.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/LSM6DSL%20Datasheet.pdf)
+- [Datasheets and Information/TMP102 Datasheet.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/TMP102%20Datasheet.pdf)
+- [Datasheets and Information/TMP102AIDRLT Digital Temperature Sensor.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/TMP102AIDRLT%20Digital%20Temperature%20Sensor.pdf)
+- [DitroniX.net-Lora-Topology-Overview.pdf](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/DitroniX.net-Lora-Topology-Overview.pdf)
 
 </details>
 
@@ -508,6 +969,36 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Code/ThingSpeak/README.md](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Code/ThingSpeak/README.md)
 - [Datasheets and Information/README.md](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/README.md)
 - [README.md](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (24)</summary>
+
+- [Certification/ESP32-C5 & ESP32-C6 & ESP32-H2 BQB Certification.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C5%20%26%20ESP32-C6%20%26%20ESP32-H2%20BQB%20Certification.pdf)
+- [Certification/ESP32-C6 Thread V1.3 Interoperability Certification.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C6%20Thread%20V1.3%20Interoperability%20Certification.pdf)
+- [Certification/ESP32-C6 Zigbee 3.0 R23 Compliant Platform Certification.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C6%20Zigbee%203.0%20R23%20Compliant%20Platform%20Certification.pdf)
+- [Certification/ESP32-C6 modules BQB Certification.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C6%20modules%20BQB%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 CE Certification.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C6-MINI-1%20CE%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 FCC Certification.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C6-MINI-1%20FCC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 IC Certification.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C6-MINI-1%20IC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 NCC .pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C6-MINI-1%20NCC%C2%A0.pdf)
+- [Certification/ESP32-C6-MINI-1 RCM Certification.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C6-MINI-1%20RCM%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 TELEC Certification.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C6-MINI-1%20TELEC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1 WFA Certification.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C6-MINI-1%20WFA%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U CE Certification.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C6-MINI-1U%20CE%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U FCC Certification.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C6-MINI-1U%20FCC%20Certification.pdf)
+- [Certification/ESP32-C6-MINI-1U IC Certification.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C6-MINI-1U%20IC%20Certification.pdf)
+- [Certification/ESP32-C6\_Thread\_1.4\_Certificate.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Certification/ESP32-C6_Thread_1.4_Certificate.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/ESP32-C6 Mini 1 Datasheet.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESP32-C6%20Mini%201%20Datasheet.pdf)
+- [Datasheets and Information/ESP32-C6 Technical Reference Manual.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESP32-C6%20Technical%20Reference%20Manual.pdf)
+- [Datasheets and Information/ESPuno Pi - Features Block Diagram - PreRelease Information.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20-%20Features%20Block%20Diagram%20-%20PreRelease%20Information.pdf)
+- [Datasheets and Information/ESPuno Pi Zero - Information Overview.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20Information%20Overview.pdf)
+- [Datasheets and Information/ESPuno Pi Zero - Overview.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20Overview.pdf)
+- [Datasheets and Information/PCA9671 Datasheet.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/PCA9671%20Datasheet.pdf)
+- [Datasheets and Information/TMP102 Datasheet.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/TMP102%20Datasheet.pdf)
+- [Datasheets and Information/TMP102AIDRLT Digital Temperature Sensor.pdf](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/TMP102AIDRLT%20Digital%20Temperature%20Sensor.pdf)
 
 </details>
 
@@ -636,6 +1127,13 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (1)</summary>
+
+- [Datasheets and Information/GEMClub TurboKit Plus V1.100 (281042) Service Manual.pdf](https://github.com/DitroniX/GEM-Generalmusic-S2-S3-Series-Synth-Retrofit-Turbokit/blob/main/Datasheets%20and%20Information/GEMClub%20TurboKit%20Plus%20V1.100%20%28281042%29%20Service%20Manual.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (6)</summary>
 
 - [Home](https://github.com/DitroniX/GEM-Generalmusic-S2-S3-Series-Synth-Retrofit-Turbokit/wiki)
@@ -655,6 +1153,15 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 <summary>Repository documents (1)</summary>
 
 - [README.md](https://github.com/DitroniX/Generalmusic/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (3)</summary>
+
+- [Turbokit/GEM S2 S3 Turbokit (270989) Installation Guide.pdf](https://github.com/DitroniX/Generalmusic/blob/main/Turbokit/GEM%20S2%20S3%20Turbokit%20%28270989%29%20Installation%20Guide.pdf)
+- [Turbokit/GEM S2 S3 Turbokit (Photos) Installation Guide.pdf](https://github.com/DitroniX/Generalmusic/blob/main/Turbokit/GEM%20S2%20S3%20Turbokit%20%28Photos%29%20Installation%20Guide.pdf)
+- [Turbokit/GEMClub TurboKit Plus V1.100 (281042) Service Manual.pdf](https://github.com/DitroniX/Generalmusic/blob/main/Turbokit/GEMClub%20TurboKit%20Plus%20V1.100%20%28281042%29%20Service%20Manual.pdf)
 
 </details>
 
@@ -688,6 +1195,44 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [GTEM ESP32 Interfacing.md](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/GTEM%20ESP32%20Interfacing.md)
 - [README.md](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/README.md)
 - [\_Example Report.txt](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/_Example%20Report.txt)
+
+</details>
+
+<details>
+<summary>PDFs (32)</summary>
+
+- [Certification/ESP-WROOM-32 BQB Certification.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Certification/ESP-WROOM-32%20BQB%20Certification.pdf)
+- [Certification/ESP-WROOM-32 FCC (BT) Certification.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Certification/ESP-WROOM-32%20FCC%20%28BT%29%20Certification.pdf)
+- [Certification/ESP-WROOM-32 FCC (Wi-Fi + BT4.0) Certification.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Certification/ESP-WROOM-32%20FCC%20%28Wi-Fi%20%2B%20BT4.0%29%20Certification.pdf)
+- [Certification/ESP-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Certification/ESP-WROOM-32%20SRRC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 & ESP-WROOM-32 MIC Certification.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Certification/ESP32-WROOM-32%20%26%20ESP-WROOM-32%20MIC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 IC Certification.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Certification/ESP32-WROOM-32%20IC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 NCC Certification.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Certification/ESP32-WROOM-32%20NCC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Certification/ESP32-WROOM-32%20SRRC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32\_Wi-Fi\_Certificate.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Certification/ESP32-WROOM-32_Wi-Fi_Certificate.pdf)
+- [Certification/Espressif Systems ESP32 B2006184 RED Appendix Final.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Certification/Espressif%20Systems%20ESP32%20B2006184%20RED%20Appendix%20Final.pdf)
+- [Certification/Espressif Systems ESP32 B2006184 RED Final.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Certification/Espressif%20Systems%20ESP32%20B2006184%20RED%20Final.pdf)
+- [Datasheets and Information/AP63203WU-7 3v3 2A 32V Datasheet.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/AP63203WU-7%203v3%202A%2032V%20Datasheet.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/Atmel ATM90E26 Datasheet.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel%20ATM90E26%20Datasheet.pdf)
+- [Datasheets and Information/Atmel-46102-SE-M90E26-ApplicationNote.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46102-SE-M90E26-ApplicationNote.pdf)
+- [Datasheets and Information/CH340 USB UART Interface Datasheet.PDF](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [Datasheets and Information/DitroniX.net Power Energy Monitor Boards SDK Overview.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20Power%20Energy%20Monitor%20Boards%20SDK%20Overview.pdf)
+- [Datasheets and Information/ESP32-WROOM-32E Datasheet.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/ESP32-WROOM-32E%20Datasheet.pdf)
+- [Datasheets and Information/GreenBrook DAT01A Transformer.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/GreenBrook%20DAT01A%20Transformer.pdf)
+- [Datasheets and Information/MCP1703A Datasheet.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/MCP1703A%20Datasheet.pdf)
+- [Datasheets and Information/SCT013-000-100A-50mA.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-000-100A-50mA.pdf)
+- [Datasheets and Information/SCT013-005-0-5A-0-1V.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-005-0-5A-0-1V.pdf)
+- [Datasheets and Information/SCT013-010-0-10A-0-1V.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-010-0-10A-0-1V.pdf)
+- [Datasheets and Information/SCT013-015-0-15A-0-1V.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-015-0-15A-0-1V.pdf)
+- [Datasheets and Information/SCT013-020-0-20A-0-1V.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-020-0-20A-0-1V.pdf)
+- [Datasheets and Information/SCT013-025-0-25A-0-1V.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-025-0-25A-0-1V.pdf)
+- [Datasheets and Information/SCT013-030-0-30A-0-1V.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-030-0-30A-0-1V.pdf)
+- [Datasheets and Information/SCT013-050-0-50A-0-1V.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-050-0-50A-0-1V.pdf)
+- [Datasheets and Information/SCT013-060-0-60A-0-1V.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-060-0-60A-0-1V.pdf)
+- [Datasheets and Information/SCT013-100-100A-1V.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-100-100A-1V.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Datasheet.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Test Report.pdf](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Test%20Report.pdf)
 
 </details>
 
@@ -727,6 +1272,41 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (29)</summary>
+
+- [Certification/19AC095LP\_深圳市安信可 (電信管制射頻器材型式認證證明)(Ver.04) r3.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Certification/19AC095LP_%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%AE%89%E4%BF%A1%E5%8F%AF%20%28%E9%9B%BB%E4%BF%A1%E7%AE%A1%E5%88%B6%E5%B0%84%E9%A0%BB%E5%99%A8%E6%9D%90%E5%9E%8B%E5%BC%8F%E8%AA%8D%E8%AD%89%E8%AD%89%E6%98%8E%29%28Ver.04%29%20r3.pdf)
+- [Certification/Certificado de Homologação Anatel ESP-12F.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Certification/Certificado%20de%20Homologa%C3%A7%C3%A3o%20Anatel%20ESP-12F.pdf)
+- [Certification/ESP-12F SRRC.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Certification/ESP-12F%20SRRC.pdf)
+- [Certification/ESP-12F\_CE.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Certification/ESP-12F_CE.pdf)
+- [Certification/ESP-12F\_FCC.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Certification/ESP-12F_FCC.pdf)
+- [Certification/ESP-12F\_IC.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Certification/ESP-12F_IC.pdf)
+- [Certification/ESP-12F\_RoHS\_Declarations.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Certification/ESP-12F_RoHS_Declarations.pdf)
+- [Certification/ESP-12S\_CE.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Certification/ESP-12S_CE.pdf)
+- [Certification/ESP-12S\_FCC.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Certification/ESP-12S_FCC.pdf)
+- [Certification/ESP-12S\_SRRC.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Certification/ESP-12S_SRRC.pdf)
+- [Certification/ESP8266EX Alibaba Cloud IoT Technical Certification.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Certification/ESP8266EX%20Alibaba%20Cloud%20IoT%20Technical%20Certification.pdf)
+- [Certification/SHEB32\_JP\_Cert.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Certification/SHEB32_JP_Cert.pdf)
+- [Certification/\[ESP-12F\]\_필증.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Certification/%5BESP-12F%5D_%ED%95%84%EC%A6%9D.pdf)
+- [Datasheets and Information/AMS1117 Datasheet.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/AMS1117%20Datasheet.pdf)
+- [Datasheets and Information/Ai-Thinker ESP-12S Datasheet.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/Ai-Thinker%20ESP-12S%20Datasheet.pdf)
+- [Datasheets and Information/CH340 USB UART Interface Datasheet.PDF](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [Datasheets and Information/MCP1703A Datasheet.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/MCP1703A%20Datasheet.pdf)
+- [Datasheets and Information/SCT013-000-100A-50mA.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/SCT013-000-100A-50mA.pdf)
+- [Datasheets and Information/SCT013-005-0-5A-0-1V.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/SCT013-005-0-5A-0-1V.pdf)
+- [Datasheets and Information/SCT013-010-0-10A-0-1V.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/SCT013-010-0-10A-0-1V.pdf)
+- [Datasheets and Information/SCT013-015-0-15A-0-1V.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/SCT013-015-0-15A-0-1V.pdf)
+- [Datasheets and Information/SCT013-020-0-20A-0-1V.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/SCT013-020-0-20A-0-1V.pdf)
+- [Datasheets and Information/SCT013-025-0-25A-0-1V.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/SCT013-025-0-25A-0-1V.pdf)
+- [Datasheets and Information/SCT013-030-0-30A-0-1V.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/SCT013-030-0-30A-0-1V.pdf)
+- [Datasheets and Information/SCT013-050-0-50A-0-1V.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/SCT013-050-0-50A-0-1V.pdf)
+- [Datasheets and Information/SCT013-060-0-60A-0-1V.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/SCT013-060-0-60A-0-1V.pdf)
+- [Datasheets and Information/SCT013-100-100A-1V.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/SCT013-100-100A-1V.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Datasheet.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Test Report.pdf](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Test%20Report.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (1)</summary>
 
 - [Home](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/wiki)
@@ -744,6 +1324,39 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Code/README.md](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Code/README.md)
 - [Datasheets and Information/README.md](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/README.md)
 - [README.md](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (27)</summary>
+
+- [Certification/ESP-WROOM-32 BQB Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Certification/ESP-WROOM-32%20BQB%20Certification.pdf)
+- [Certification/ESP-WROOM-32 FCC (BT) Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Certification/ESP-WROOM-32%20FCC%20%28BT%29%20Certification.pdf)
+- [Certification/ESP-WROOM-32 FCC (Wi-Fi + BT4.0) Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Certification/ESP-WROOM-32%20FCC%20%28Wi-Fi%20%2B%20BT4.0%29%20Certification.pdf)
+- [Certification/ESP-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Certification/ESP-WROOM-32%20SRRC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 & ESP-WROOM-32 MIC Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Certification/ESP32-WROOM-32%20%26%20ESP-WROOM-32%20MIC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 IC Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Certification/ESP32-WROOM-32%20IC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 NCC Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Certification/ESP32-WROOM-32%20NCC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Certification/ESP32-WROOM-32%20SRRC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32\_Wi-Fi\_Certificate.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Certification/ESP32-WROOM-32_Wi-Fi_Certificate.pdf)
+- [Certification/Espressif Systems ESP32 B2006184 RED Appendix Final.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Certification/Espressif%20Systems%20ESP32%20B2006184%20RED%20Appendix%20Final.pdf)
+- [Certification/Espressif Systems ESP32 B2006184 RED Final.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Certification/Espressif%20Systems%20ESP32%20B2006184%20RED%20Final.pdf)
+- [Datasheets and Information/AMS1117 Datasheet.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/AMS1117%20Datasheet.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/CH340 USB UART Interface Datasheet.PDF](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [Datasheets and Information/ESP-WROOM-32 BQB Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/ESP-WROOM-32%20BQB%20Certification.pdf)
+- [Datasheets and Information/ESP-WROOM-32 FCC (BT) Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/ESP-WROOM-32%20FCC%20%28BT%29%20Certification.pdf)
+- [Datasheets and Information/ESP-WROOM-32 FCC (Wi-Fi + BT4.0) Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/ESP-WROOM-32%20FCC%20%28Wi-Fi%20%2B%20BT4.0%29%20Certification.pdf)
+- [Datasheets and Information/ESP-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/ESP-WROOM-32%20SRRC%20Certification.pdf)
+- [Datasheets and Information/ESP32-WROOM-32 & ESP-WROOM-32 MIC Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/ESP32-WROOM-32%20%26%20ESP-WROOM-32%20MIC%20Certification.pdf)
+- [Datasheets and Information/ESP32-WROOM-32 IC Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/ESP32-WROOM-32%20IC%20Certification.pdf)
+- [Datasheets and Information/ESP32-WROOM-32 NCC Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/ESP32-WROOM-32%20NCC%20Certification.pdf)
+- [Datasheets and Information/ESP32-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/ESP32-WROOM-32%20SRRC%20Certification.pdf)
+- [Datasheets and Information/ESP32-WROOM-32E Datasheet.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/ESP32-WROOM-32E%20Datasheet.pdf)
+- [Datasheets and Information/ESP32-WROOM-32\_Wi-Fi\_Certificate.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/ESP32-WROOM-32_Wi-Fi_Certificate.pdf)
+- [Datasheets and Information/Espressif Systems ESP32 B2006184 RED Appendix Final.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/Espressif%20Systems%20ESP32%20B2006184%20RED%20Appendix%20Final.pdf)
+- [Datasheets and Information/Espressif Systems ESP32 B2006184 RED Final.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/Espressif%20Systems%20ESP32%20B2006184%20RED%20Final.pdf)
+- [Datasheets and Information/MCP1703A Datasheet.pdf](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/blob/main/Datasheets%20and%20Information/MCP1703A%20Datasheet.pdf)
 
 </details>
 
@@ -775,6 +1388,16 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (4)</summary>
+
+- [Datasheets and Information/Atmel M90E36A Datasheet (Annotated).pdf](https://github.com/DitroniX/Home-Assistant-Dev/blob/main/Datasheets%20and%20Information/Atmel%20M90E36A%20Datasheet%20%28Annotated%29.pdf)
+- [Datasheets and Information/Atmel-46004-SE-M90E36A-Datasheet.pdf](https://github.com/DitroniX/Home-Assistant-Dev/blob/main/Datasheets%20and%20Information/Atmel-46004-SE-M90E36A-Datasheet.pdf)
+- [Datasheets and Information/Atmel-46104-SE-M90E36A- ApplicationNote .pdf](https://github.com/DitroniX/Home-Assistant-Dev/blob/main/Datasheets%20and%20Information/Atmel-46104-SE-M90E36A-%20ApplicationNote%20.pdf)
+- [Datasheets and Information/TCA6408A Datasheet.pdf](https://github.com/DitroniX/Home-Assistant-Dev/blob/main/Datasheets%20and%20Information/TCA6408A%20Datasheet.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (5)</summary>
 
 - [ATM90E32 ATM90E36 Registers](https://github.com/DitroniX/Home-Assistant-Dev/wiki/ATM90E32-ATM90E36-Registers)
@@ -799,6 +1422,52 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Datasheets and Information/README.md](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/README.md)
 - [DitroniX.net Board Versions and Revisions.md](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/DitroniX.net%20Board%20Versions%20and%20Revisions.md)
 - [README.md](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (40)</summary>
+
+- [Certification/ESP32-C3-MIN-1 & ESP32-C3-WROOM-02 BQB Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MIN-1%20%26%20ESP32-C3-WROOM-02%20BQB%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 ACMA DoC.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1%20ACMA%20DoC.pdf)
+- [Certification/ESP32-C3-MINI-1 ANATEL Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1%20ANATEL%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 FCC Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1%20FCC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 IC Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1%20IC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 KCC Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1%20KCC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 NCC Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1%20NCC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 RSM DoC.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1%20RSM%20DoC.pdf)
+- [Certification/ESP32-C3-MINI-1 SIRIM Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1%20SIRIM%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 SRRC.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1%20SRRC.pdf)
+- [Certification/ESP32-C3-MINI-1 TELEC Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1%20TELEC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 Wi-Fi Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1%20Wi-Fi%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1-CE Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1-CE%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1U CE Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1U%20CE%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1U FCC Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1U%20FCC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1U IC Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1U%20IC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1U KCC Certification.PDF](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1U%20KCC%20Certification.PDF)
+- [Certification/ESP32-C3-MINI-1U NCC Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1U%20NCC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1U SRRC Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1U%20SRRC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1U TELEC Certification.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Certification/ESP32-C3-MINI-1U%20TELEC%20Certification.pdf)
+- [Datasheets and Information/ADS1115 16Bit ADC Datasheet.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/ADS1115%2016Bit%20ADC%20Datasheet.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/BHFUSE BSMD1812 Series Dataasheet.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/BHFUSE%20BSMD1812%20Series%20Dataasheet.pdf)
+- [Datasheets and Information/CC6921B Current Sensor Datasheet.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/CC6921B%20Current%20Sensor%20Datasheet.pdf)
+- [Datasheets and Information/DitroniX.net IBEM - IoT Battery Energy Monitor Board SDK Overview.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20IBEM%20-%20IoT%20Battery%20Energy%20Monitor%20Board%20SDK%20Overview.pdf)
+- [Datasheets and Information/DitroniX.net STEM Energy Monitors SDK Board Options.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20STEM%20Energy%20Monitors%20SDK%20Board%20Options.pdf)
+- [Datasheets and Information/Espressif ESP32-C3 Series Datasheet.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/Espressif%20ESP32-C3%20Series%20Datasheet.pdf)
+- [Datasheets and Information/Espressif ESP32-C3-MINI-1 Datasheet.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/Espressif%20ESP32-C3-MINI-1%20Datasheet.pdf)
+- [Datasheets and Information/IBEM-ESP32C3-1 IoT Battery Energy Monitor SDK v1.2404.101P - Schematic.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-1%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.101P%20-%20Schematic.pdf)
+- [Datasheets and Information/IBEM-ESP32C3-1 IoT Battery Energy Monitor SDK v1.2404.102P - Schematic.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-1%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf)
+- [Datasheets and Information/IBEM-ESP32C3-1U IoT Battery Energy Monitor SDK v1.2404.102P - Schematic.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-1U%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf)
+- [Datasheets and Information/IBEM-ESP32C3-SDK Board Underside Solder Pads and Connections.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-SDK%20Board%20Underside%20Solder%20Pads%20and%20Connections.pdf)
+- [Datasheets and Information/IBEM-ESP32C3-SDK v1 2403-100 PROTO Pin Mapping.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-SDK%20v1%202403-100%20PROTO%20Pin%20Mapping.pdf)
+- [Datasheets and Information/IBEM-ESP32C3-SDK v1 2403-100 PROTO Schematic.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-SDK%20v1%202403-100%20PROTO%20Schematic.pdf)
+- [Datasheets and Information/IBEM-ESP32C3-SDK v1 2404-101P Pin Mapping.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM-ESP32C3-SDK%20v1%202404-101P%20Pin%20Mapping.pdf)
+- [Datasheets and Information/MMUN2211LT1G SOT23 NPN Datasheet.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/MMUN2211LT1G%20SOT23%20NPN%20Datasheet.pdf)
+- [Datasheets and Information/SSP9481 80V to 3V3 DCDC SMPS Datasheet.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/SSP9481%2080V%20to%203V3%20DCDC%20SMPS%20Datasheet.pdf)
+- [Datasheets and Information/TE Connectivity 2834006-1 Connector Datasheet.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/TE%20Connectivity%202834006-1%20Connector%20Datasheet.pdf)
+- [Datasheets and Information/TOGIALED S1615 RGB Datasheet.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/TOGIALED%20S1615%20RGB%20Datasheet.pdf)
+- [Datasheets and Information/WCH CH340K USB UART Datasheet.pdf](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/WCH%20CH340K%20USB%20UART%20Datasheet.pdf)
 
 </details>
 
@@ -835,6 +1504,55 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Datasheets and Information/Transformer Info.txt](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/Transformer%20Info.txt)
 - [README.md](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/README.md)
 - [Transformer Info.txt](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Transformer%20Info.txt)
+
+</details>
+
+<details>
+<summary>PDFs (43)</summary>
+
+- [Certification/ESP-WROOM-32 BQB Certification.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Certification/ESP-WROOM-32%20BQB%20Certification.pdf)
+- [Certification/ESP-WROOM-32 FCC (BT) Certification.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Certification/ESP-WROOM-32%20FCC%20%28BT%29%20Certification.pdf)
+- [Certification/ESP-WROOM-32 FCC (Wi-Fi + BT4.0) Certification.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Certification/ESP-WROOM-32%20FCC%20%28Wi-Fi%20%2B%20BT4.0%29%20Certification.pdf)
+- [Certification/ESP-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Certification/ESP-WROOM-32%20SRRC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 & ESP-WROOM-32 MIC Certification.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Certification/ESP32-WROOM-32%20%26%20ESP-WROOM-32%20MIC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 IC Certification.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Certification/ESP32-WROOM-32%20IC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 NCC Certification.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Certification/ESP32-WROOM-32%20NCC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Certification/ESP32-WROOM-32%20SRRC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32\_Wi-Fi\_Certificate.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Certification/ESP32-WROOM-32_Wi-Fi_Certificate.pdf)
+- [Certification/Espressif Systems ESP32 B2006184 RED Appendix Final.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Certification/Espressif%20Systems%20ESP32%20B2006184%20RED%20Appendix%20Final.pdf)
+- [Certification/Espressif Systems ESP32 B2006184 RED Final.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Certification/Espressif%20Systems%20ESP32%20B2006184%20RED%20Final.pdf)
+- [Certification/Microchip\_REACH\_Statement.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Certification/Microchip_REACH_Statement.pdf)
+- [Certification/Microchip\_RoHS\_Certificate.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Certification/Microchip_RoHS_Certificate.pdf)
+- [Datasheets and Information/AP63203WU-7 3v3 2A 32V Datasheet.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/AP63203WU-7%203v3%202A%2032V%20Datasheet.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/Atmel M90E32AS Datasheet (Annotated).pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/Atmel%20M90E32AS%20Datasheet%20%28Annotated%29.pdf)
+- [Datasheets and Information/Atmel M90E36A Datasheet (Annotated).pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/Atmel%20M90E36A%20Datasheet%20%28Annotated%29.pdf)
+- [Datasheets and Information/Atmel-46003-SE-M90E32AS-Datasheet.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/Atmel-46003-SE-M90E32AS-Datasheet.pdf)
+- [Datasheets and Information/Atmel-46004-SE-M90E36A-Datasheet.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/Atmel-46004-SE-M90E36A-Datasheet.pdf)
+- [Datasheets and Information/Atmel-46103-SE-M90E32AS-ApplicationNote.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/Atmel-46103-SE-M90E32AS-ApplicationNote.pdf)
+- [Datasheets and Information/Atmel-46104-SE-M90E36A- ApplicationNote .pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/Atmel-46104-SE-M90E36A-%20ApplicationNote%20.pdf)
+- [Datasheets and Information/CH340 USB UART Interface Datasheet.PDF](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [Datasheets and Information/DitroniX.net Power Energy Monitor Boards SDK Overview.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/DitroniX.net%20Power%20Energy%20Monitor%20Boards%20SDK%20Overview.pdf)
+- [Datasheets and Information/DitroniX.net STEM Energy Monitors SDK Board Options.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/DitroniX.net%20STEM%20Energy%20Monitors%20SDK%20Board%20Options.pdf)
+- [Datasheets and Information/ESP32-WROOM-32E Datasheet.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/ESP32-WROOM-32E%20Datasheet.pdf)
+- [Datasheets and Information/GreenBrook DAT01A Transformer.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/GreenBrook%20DAT01A%20Transformer.pdf)
+- [Datasheets and Information/IPEC ESP32E ATM90E32 SDK 1.2306.101 - BETA Schematic.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/IPEC%20ESP32E%20ATM90E32%20SDK%201.2306.101%20-%20BETA%20Schematic.pdf)
+- [Datasheets and Information/IPEC ESP32E ATM90E32 SDK Production 1.2308.103P - Schematic.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/IPEC%20ESP32E%20ATM90E32%20SDK%20Production%201.2308.103P%20-%20Schematic.pdf)
+- [Datasheets and Information/IPEC ESP32UE ATM90E32 SDK Production 1.2308.103P - Schematic.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/IPEC%20ESP32UE%20ATM90E32%20SDK%20Production%201.2308.103P%20-%20Schematic.pdf)
+- [Datasheets and Information/Microchip Platform Energy Monitors.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/Microchip%20Platform%20Energy%20Monitors.pdf)
+- [Datasheets and Information/Microchip-ATM90E3x Brochure.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/Microchip-ATM90E3x%20Brochure.pdf)
+- [Datasheets and Information/SCT013-000-100A-50mA.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/SCT013-000-100A-50mA.pdf)
+- [Datasheets and Information/SCT013-005-0-5A-0-1V.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/SCT013-005-0-5A-0-1V.pdf)
+- [Datasheets and Information/SCT013-010-0-10A-0-1V.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/SCT013-010-0-10A-0-1V.pdf)
+- [Datasheets and Information/SCT013-015-0-15A-0-1V.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/SCT013-015-0-15A-0-1V.pdf)
+- [Datasheets and Information/SCT013-020-0-20A-0-1V.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/SCT013-020-0-20A-0-1V.pdf)
+- [Datasheets and Information/SCT013-025-0-25A-0-1V.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/SCT013-025-0-25A-0-1V.pdf)
+- [Datasheets and Information/SCT013-030-0-30A-0-1V.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/SCT013-030-0-30A-0-1V.pdf)
+- [Datasheets and Information/SCT013-050-0-50A-0-1V.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/SCT013-050-0-50A-0-1V.pdf)
+- [Datasheets and Information/SCT013-060-0-60A-0-1V.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/SCT013-060-0-60A-0-1V.pdf)
+- [Datasheets and Information/SCT013-100-100A-1V.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/SCT013-100-100A-1V.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Datasheet.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Test Report.pdf](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Test%20Report.pdf)
 
 </details>
 
@@ -882,6 +1600,57 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [DitroniX.net Board Versions and Revisions.txt](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/DitroniX.net%20Board%20Versions%20and%20Revisions.txt)
 - [README.md](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/README.md)
 - [Transformer Info.txt](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Transformer%20Info.txt)
+
+</details>
+
+<details>
+<summary>PDFs (45)</summary>
+
+- [Certification/ESP-WROOM-32 BQB Certification.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Certification/ESP-WROOM-32%20BQB%20Certification.pdf)
+- [Certification/ESP-WROOM-32 FCC (BT) Certification.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Certification/ESP-WROOM-32%20FCC%20%28BT%29%20Certification.pdf)
+- [Certification/ESP-WROOM-32 FCC (Wi-Fi + BT4.0) Certification.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Certification/ESP-WROOM-32%20FCC%20%28Wi-Fi%20%2B%20BT4.0%29%20Certification.pdf)
+- [Certification/ESP-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Certification/ESP-WROOM-32%20SRRC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 & ESP-WROOM-32 MIC Certification.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Certification/ESP32-WROOM-32%20%26%20ESP-WROOM-32%20MIC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 IC Certification.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Certification/ESP32-WROOM-32%20IC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 NCC Certification.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Certification/ESP32-WROOM-32%20NCC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Certification/ESP32-WROOM-32%20SRRC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32\_Wi-Fi\_Certificate.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Certification/ESP32-WROOM-32_Wi-Fi_Certificate.pdf)
+- [Certification/Espressif Systems ESP32 B2006184 RED Appendix Final.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Certification/Espressif%20Systems%20ESP32%20B2006184%20RED%20Appendix%20Final.pdf)
+- [Certification/Espressif Systems ESP32 B2006184 RED Final.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Certification/Espressif%20Systems%20ESP32%20B2006184%20RED%20Final.pdf)
+- [Certification/Microchip\_REACH\_Statement.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Certification/Microchip_REACH_Statement.pdf)
+- [Certification/Microchip\_RoHS\_Certificate.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Certification/Microchip_RoHS_Certificate.pdf)
+- [Datasheets and Information/AP63203WU-7 3v3 2A 32V Datasheet.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AP63203WU-7%203v3%202A%2032V%20Datasheet.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/Atmel M90E32AS Datasheet (Annotated).pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel%20M90E32AS%20Datasheet%20%28Annotated%29.pdf)
+- [Datasheets and Information/Atmel M90E36A Datasheet (Annotated).pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel%20M90E36A%20Datasheet%20%28Annotated%29.pdf)
+- [Datasheets and Information/Atmel-46003-SE-M90E32AS-Datasheet.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46003-SE-M90E32AS-Datasheet.pdf)
+- [Datasheets and Information/Atmel-46004-SE-M90E36A-Datasheet.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46004-SE-M90E36A-Datasheet.pdf)
+- [Datasheets and Information/Atmel-46103-SE-M90E32AS-ApplicationNote.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46103-SE-M90E32AS-ApplicationNote.pdf)
+- [Datasheets and Information/Atmel-46104-SE-M90E36A- ApplicationNote .pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46104-SE-M90E36A-%20ApplicationNote%20.pdf)
+- [Datasheets and Information/CH340 USB UART Interface Datasheet.PDF](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [Datasheets and Information/DitroniX.net Power Energy Monitor Boards SDK Overview.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20Power%20Energy%20Monitor%20Boards%20SDK%20Overview.pdf)
+- [Datasheets and Information/DitroniX.net STEM Energy Monitors SDK Board Options.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20STEM%20Energy%20Monitors%20SDK%20Board%20Options.pdf)
+- [Datasheets and Information/ESP32-WROOM-32E Datasheet.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/ESP32-WROOM-32E%20Datasheet.pdf)
+- [Datasheets and Information/GreenBrook DAT01A Transformer.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GreenBrook%20DAT01A%20Transformer.pdf)
+- [Datasheets and Information/IPEM AC Input Connections.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20AC%20Input%20Connections.pdf)
+- [Datasheets and Information/IPEM ESP32 ATM90E32 ATM90E36 SDK 1.2302.201P Schematic.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20ESP32%20ATM90E32%20ATM90E36%20SDK%201.2302.201P%20Schematic.pdf)
+- [Datasheets and Information/IPEM ESP32 ATM90E32 ATM90E36 Variant SDK 1.2303.201PU.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20ESP32%20ATM90E32%20ATM90E36%20Variant%20SDK%201.2303.201PU.pdf)
+- [Datasheets and Information/IPEM ESP32UE ATM90E32 Variant SDK 1.2304.203P Schematic.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20ESP32UE%20ATM90E32%20Variant%20SDK%201.2304.203P%20Schematic.pdf)
+- [Datasheets and Information/IPEM ESP32UE ATM90E36 Variant SDK 1.2306.204P Schematic.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20ESP32UE%20ATM90E36%20Variant%20SDK%201.2306.204P%20Schematic.pdf)
+- [Datasheets and Information/Microchip Platform Energy Monitors.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Microchip%20Platform%20Energy%20Monitors.pdf)
+- [Datasheets and Information/Microchip-ATM90E3x Brochure.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Microchip-ATM90E3x%20Brochure.pdf)
+- [Datasheets and Information/SCT013-000-100A-50mA.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-000-100A-50mA.pdf)
+- [Datasheets and Information/SCT013-005-0-5A-0-1V.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-005-0-5A-0-1V.pdf)
+- [Datasheets and Information/SCT013-010-0-10A-0-1V.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-010-0-10A-0-1V.pdf)
+- [Datasheets and Information/SCT013-015-0-15A-0-1V.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-015-0-15A-0-1V.pdf)
+- [Datasheets and Information/SCT013-020-0-20A-0-1V.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-020-0-20A-0-1V.pdf)
+- [Datasheets and Information/SCT013-025-0-25A-0-1V.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-025-0-25A-0-1V.pdf)
+- [Datasheets and Information/SCT013-030-0-30A-0-1V.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-030-0-30A-0-1V.pdf)
+- [Datasheets and Information/SCT013-050-0-50A-0-1V.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-050-0-50A-0-1V.pdf)
+- [Datasheets and Information/SCT013-060-0-60A-0-1V.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-060-0-60A-0-1V.pdf)
+- [Datasheets and Information/SCT013-100-100A-1V.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-100-100A-1V.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Datasheet.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Test Report.pdf](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Test%20Report.pdf)
 
 </details>
 
@@ -942,6 +1711,90 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (78)</summary>
+
+- [Certification/25092203-0\_Espressif\_ESP32-C5-WROOM-1U\_19\_CRT.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/25092203-0_Espressif_ESP32-C5-WROOM-1U_19_CRT.pdf)
+- [Certification/Critical Safety Certification.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/Critical%20Safety%20Certification.pdf)
+- [Certification/ESP32-C5 modules BQB certificaiton - Qualified Product Details.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5%20modules%20BQB%20certificaiton%20-%20Qualified%20Product%20Details.pdf)
+- [Certification/ESP32-C5-WROOM-1 CE Certification.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1%20CE%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1 SRRC Certification.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1%20SRRC%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1U KCC.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1U%20KCC.pdf)
+- [Certification/ESP32-C5-WROOM-1U MIC 2484MHz Certification.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1U%20MIC%202484MHz%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1U MIC 5G Certification.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1U%20MIC%205G%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1U WFA.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1U%20WFA.pdf)
+- [Certification/EU Declaration of Conformity for Espressif Modules and Development Boards.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/EU%20Declaration%20of%20Conformity%20for%20Espressif%20Modules%20and%20Development%20Boards.pdf)
+- [Certification/Environmental Compliance Declaration for Espressif Products.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/Environmental%20Compliance%20Declaration%20for%20Espressif%20Products.pdf)
+- [Certification/KC Cert for ESP32-C5-WROOM-1\_2025.9.29.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/KC%20Cert%20for%20ESP32-C5-WROOM-1_2025.9.29.pdf)
+- [Certification/Microchip\_REACH\_Statement.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/Microchip_REACH_Statement.pdf)
+- [Certification/Microchip\_RoHS\_Certificate.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/Microchip_RoHS_Certificate.pdf)
+- [Certification/SIM7020G\_RCM\_Certificate\_2020.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7020G_RCM_Certificate_2020.pdf)
+- [Certification/SIM7070-PCIE\_Series\_SPEC\_EN\_20240709.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070-PCIE_Series_SPEC_EN_20240709.pdf)
+- [Certification/SIM7070G&amp;SIM7070G-PCIE\_CE\_RED Evaluation Certificate\_2020.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G%26amp%3BSIM7070G-PCIE_CE_RED%20Evaluation%20Certificate_2020.pdf)
+- [Certification/SIM7070G&amp;SIM7070G-PCIE\_IC\_Grant\_2020.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G%26amp%3BSIM7070G-PCIE_IC_Grant_2020.pdf)
+- [Certification/SIM7070G&amp;SIM7070G-PCIE\_RCM\_Compliance Certificate\_2020.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G%26amp%3BSIM7070G-PCIE_RCM_Compliance%20Certificate_2020.pdf)
+- [Certification/SIM7070G,SIM7070G-PCIE ROHS Test Report\_20200114.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G%2CSIM7070G-PCIE%20ROHS%20Test%20Report_20200114.pdf)
+- [Certification/SIM7070G-HP\_REACH\_Test Report\_2024.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G-HP_REACH_Test%20Report_2024.pdf)
+- [Certification/SIM7070G-HP\_RoHS\_Test Report\_2024.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G-HP_RoHS_Test%20Report_2024.pdf)
+- [Certification/SIM7070G-PCIE-TT\_SPEC\_EN\_20240709.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G-PCIE-TT_SPEC_EN_20240709.pdf)
+- [Certification/SIM7070GSIM7070G-PCIE-REACH\_Test Report\_20200114.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070GSIM7070G-PCIE-REACH_Test%20Report_20200114.pdf)
+- [Certification/SIM7070G\_AT&amp;T\_Certificate\_2020.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G_AT%26amp%3BT_Certificate_2020.pdf)
+- [Certification/SIM7070G\_AT&amp;T\_Certificate\_20240502\_NEW.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G_AT%26amp%3BT_Certificate_20240502_NEW.pdf)
+- [Certification/SIM7070G\_Deutsche Telekom\_Certificate\_2021.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G_Deutsche%20Telekom_Certificate_2021.pdf)
+- [Certification/SIM7070G\_GCF Certificate\_2024.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G_GCF%20Certificate_2024.pdf)
+- [Certification/SIM7070G\_GCF\_Certificate\_2020.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G_GCF_Certificate_2020.pdf)
+- [Certification/SIM7070G\_Jate\_Certificate\_2020.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G_Jate_Certificate_2020.pdf)
+- [Certification/SIM7070G\_PTCRB\_Certificate\_2020.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G_PTCRB_Certificate_2020.pdf)
+- [Certification/SIM7070G\_REACH\_Test Report\_2024.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G_REACH_Test%20Report_2024.pdf)
+- [Certification/SIM7070G\_RoHS\_Test Report\_2024.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G_RoHS_Test%20Report_2024.pdf)
+- [Certification/SIM7070G\_T-mobile\_Certificate\_2021.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G_T-mobile_Certificate_2021.pdf)
+- [Certification/SIM7070G\_Telec\_20-1492\_Certificate\_2020.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G_Telec_20-1492_Certificate_2020.pdf)
+- [Certification/SIM7070G\_Telec\_20-1493\_Certificate\_2020.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G_Telec_20-1493_Certificate_2020.pdf)
+- [Certification/SIM7070G\_US Cellular\_Certificate\_2021.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SIM7070G_US%20Cellular_Certificate_2021.pdf)
+- [Certification/SN25C0297\_Espressif\_ESP32-C5-WROOM-1U\_EU-TEC.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SN25C0297_Espressif_ESP32-C5-WROOM-1U_EU-TEC.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/Atmel M90E36A Datasheet (Annotated).pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel%20M90E36A%20Datasheet%20%28Annotated%29.pdf)
+- [Datasheets and Information/Atmel-46004-SE-M90E36A-Datasheet.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46004-SE-M90E36A-Datasheet.pdf)
+- [Datasheets and Information/Chipanalog CS485xx Datasheet Version1.03en.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Chipanalog%20CS485xx%20Datasheet%20Version1.03en.pdf)
+- [Datasheets and Information/IPEM NBIoT AC Input.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20NBIoT%20AC%20Input.pdf)
+- [Datasheets and Information/Microchip Platform Energy Monitors.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Microchip%20Platform%20Energy%20Monitors.pdf)
+- [Datasheets and Information/Microchip-ATM90E3x Brochure.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Microchip-ATM90E3x%20Brochure.pdf)
+- [Datasheets and Information/Non\_intrusive\_load\_monitoring\_using\_high\_frequency\_measurements\_and\_machine\_learning.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Non_intrusive_load_monitoring_using_high_frequency_measurements_and_machine_learning.pdf)
+- [Datasheets and Information/OPCT16AL Datasheet.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/OPCT16AL%20Datasheet.pdf)
+- [Datasheets and Information/P24C64C EEPROM Datasheet.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/P24C64C%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/PA320xNL\_Series\_DS.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PA320xNL_Series_DS.pdf)
+- [Datasheets and Information/PC817C Opto Datasheet.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PC817C%20Opto%20Datasheet.pdf)
+- [Datasheets and Information/Rogowski MRC 16 24 36 Datasheet.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Rogowski%20MRC%2016%2024%2036%20Datasheet.pdf)
+- [Datasheets and Information/SCT013-000-100A-50mA.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-000-100A-50mA.pdf)
+- [Datasheets and Information/SCT013-005-0-5A-0-1V.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-005-0-5A-0-1V.pdf)
+- [Datasheets and Information/SCT013-010-0-10A-0-1V.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-010-0-10A-0-1V.pdf)
+- [Datasheets and Information/SCT013-015-0-15A-0-1V.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-015-0-15A-0-1V.pdf)
+- [Datasheets and Information/SCT013-020-0-20A-0-1V.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-020-0-20A-0-1V.pdf)
+- [Datasheets and Information/SCT013-025-0-25A-0-1V.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-025-0-25A-0-1V.pdf)
+- [Datasheets and Information/SCT013-030-0-30A-0-1V.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-030-0-30A-0-1V.pdf)
+- [Datasheets and Information/SCT013-050-0-50A-0-1V.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-050-0-50A-0-1V.pdf)
+- [Datasheets and Information/SCT013-060-0-60A-0-1V.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-060-0-60A-0-1V.pdf)
+- [Datasheets and Information/SCT013-100-100A-1V.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-100-100A-1V.pdf)
+- [Datasheets and Information/SIM7070 Series&amp;SIM7000\_Compatible\_Design\_V1.00.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SIM7070%20Series%26amp%3BSIM7000_Compatible_Design_V1.00.pdf)
+- [Datasheets and Information/SIM7070\_SIM7080\_SIM7090 Series\_AT Command Manual\_V1.07.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SIM7070_SIM7080_SIM7090%20Series_AT%20Command%20Manual_V1.07.pdf)
+- [Datasheets and Information/SIM7070\_SIM7080\_SIM7090 Series\_FTP(S)\_Application Note\_V1.02.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SIM7070_SIM7080_SIM7090%20Series_FTP%28S%29_Application%20Note_V1.02.pdf)
+- [Datasheets and Information/SIM7070\_SIM7080\_SIM7090 Series\_GNSS\_Application Note\_V1.02.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SIM7070_SIM7080_SIM7090%20Series_GNSS_Application%20Note_V1.02.pdf)
+- [Datasheets and Information/SIM7070\_SIM7080\_SIM7090 Series\_HTTP(S)\_Application Note\_V1.02.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SIM7070_SIM7080_SIM7090%20Series_HTTP%28S%29_Application%20Note_V1.02.pdf)
+- [Datasheets and Information/SIM7070\_SIM7080\_SIM7090 Series\_Low Power Mode\_Application Note\_V1.02.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SIM7070_SIM7080_SIM7090%20Series_Low%20Power%20Mode_Application%20Note_V1.02.pdf)
+- [Datasheets and Information/SIM7070\_SIM7080\_SIM7090 Series\_ThreadX API\_V1.00.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SIM7070_SIM7080_SIM7090%20Series_ThreadX%20API_V1.00.pdf)
+- [Datasheets and Information/SIM7070\_SIM7080\_SIM7090 Series\_ThreadX DAM\_User Guide\_V1.00.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SIM7070_SIM7080_SIM7090%20Series_ThreadX%20DAM_User%20Guide_V1.00.pdf)
+- [Datasheets and Information/SIM7070\_Series\_SPEC\_20240717.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SIM7070_Series_SPEC_20240717.pdf)
+- [Datasheets and Information/TMP102 Temperature Sensor Datasheet.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/TMP102%20Temperature%20Sensor%20Datasheet.pdf)
+- [Datasheets and Information/TMP102AIDRLT Digital Temperature Sensor.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/TMP102AIDRLT%20Digital%20Temperature%20Sensor.pdf)
+- [Datasheets and Information/WS2811 Datasheet.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/WS2811%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Datasheet.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Test Report.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Test%20Report.pdf)
+- [Datasheets and Information/esp-idf-en-v5.3-esp32c5 Programming.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/esp-idf-en-v5.3-esp32c5%20Programming.pdf)
+- [Datasheets and Information/esp32-c5-wroom-1\_wroom-1u\_datasheet\_en.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/esp32-c5-wroom-1_wroom-1u_datasheet_en.pdf)
+- [Datasheets and Information/esp32-c5\_datasheet\_en.pdf](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/esp32-c5_datasheet_en.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (13)</summary>
 
 - [AC Current and Power Monitoring](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power-Monitoring)
@@ -981,6 +1834,53 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Datasheets and Information/Transformer Info.txt](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Transformer%20Info.txt)
 - [Enclosure 3D/README.md](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Enclosure%203D/README.md)
 - [README.md](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (41)</summary>
+
+- [Certification/Microchip\_REACH\_Statement.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Certification/Microchip_REACH_Statement.pdf)
+- [Certification/Microchip\_RoHS\_Certificate.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Certification/Microchip_RoHS_Certificate.pdf)
+- [Datasheets and Information/ADS1115 16Bit ADC Datasheet.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/ADS1115%2016Bit%20ADC%20Datasheet.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/Atmel M90E32AS Datasheet (Annotated).pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel%20M90E32AS%20Datasheet%20%28Annotated%29.pdf)
+- [Datasheets and Information/Atmel M90E36A Datasheet (Annotated).pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel%20M90E36A%20Datasheet%20%28Annotated%29.pdf)
+- [Datasheets and Information/Atmel-46003-SE-M90E32AS-Datasheet.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46003-SE-M90E32AS-Datasheet.pdf)
+- [Datasheets and Information/Atmel-46004-SE-M90E36A-Datasheet.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46004-SE-M90E36A-Datasheet.pdf)
+- [Datasheets and Information/Atmel-46103-SE-M90E32AS-ApplicationNote.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46103-SE-M90E32AS-ApplicationNote.pdf)
+- [Datasheets and Information/Atmel-46104-SE-M90E36A- ApplicationNote .pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46104-SE-M90E36A-%20ApplicationNote%20.pdf)
+- [Datasheets and Information/DS3231 Datasheet.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DS3231%20Datasheet.pdf)
+- [Datasheets and Information/DitroniX.net IPEM Raspberry Pi PiHat Power Energy Monitor Board SDK Overview.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20IPEM%20Raspberry%20Pi%20PiHat%20Power%20Energy%20Monitor%20Board%20SDK%20Overview.pdf)
+- [Datasheets and Information/DitroniX.net STEM Energy Monitors SDK Board Options.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20STEM%20Energy%20Monitors%20SDK%20Board%20Options.pdf)
+- [Datasheets and Information/GreenBrook DAT01A Transformer.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GreenBrook%20DAT01A%20Transformer.pdf)
+- [Datasheets and Information/IPEM AC Input Connections.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20AC%20Input%20Connections.pdf)
+- [Datasheets and Information/IPEM Raspberry Pi PiHat ATM90E36 1.2501.101 Schematic.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2501.101%20Schematic.pdf)
+- [Datasheets and Information/IPEM Raspberry Pi PiHat ATM90E36 1.2503.103 Schematic.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2503.103%20Schematic.pdf)
+- [Datasheets and Information/IPEM Raspberry Pi PiHat ATM90E36 1.2604.104 Schematic BLK.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic%20BLK.pdf)
+- [Datasheets and Information/IPEM Raspberry Pi PiHat ATM90E36 1.2604.104 Schematic.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic.pdf)
+- [Datasheets and Information/IPEM Raspberry Pi PiHat Lite ATM90E36 1.2501.101 Schematic.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Schematic.pdf)
+- [Datasheets and Information/IPEM Raspberry Pi PiHat Lite ATM90E36 1.2503.103 Schematic.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2503.103%20Schematic.pdf)
+- [Datasheets and Information/MCP4728-E\_UN Datasheet.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/MCP4728-E_UN%20Datasheet.pdf)
+- [Datasheets and Information/Microchip Platform Energy Monitors.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Microchip%20Platform%20Energy%20Monitors.pdf)
+- [Datasheets and Information/Microchip-ATM90E3x Brochure.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Microchip-ATM90E3x%20Brochure.pdf)
+- [Datasheets and Information/PA320xNL\_Series\_DS.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PA320xNL_Series_DS.pdf)
+- [Datasheets and Information/PCA9671 Datasheet.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PCA9671%20Datasheet.pdf)
+- [Datasheets and Information/Relay G6K-2F-Y-5V Datasheet.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Relay%20G6K-2F-Y-5V%20Datasheet.pdf)
+- [Datasheets and Information/SCT013-000-100A-50mA.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-000-100A-50mA.pdf)
+- [Datasheets and Information/SCT013-005-0-5A-0-1V.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-005-0-5A-0-1V.pdf)
+- [Datasheets and Information/SCT013-010-0-10A-0-1V.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-010-0-10A-0-1V.pdf)
+- [Datasheets and Information/SCT013-015-0-15A-0-1V.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-015-0-15A-0-1V.pdf)
+- [Datasheets and Information/SCT013-020-0-20A-0-1V.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-020-0-20A-0-1V.pdf)
+- [Datasheets and Information/SCT013-025-0-25A-0-1V.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-025-0-25A-0-1V.pdf)
+- [Datasheets and Information/SCT013-030-0-30A-0-1V.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-030-0-30A-0-1V.pdf)
+- [Datasheets and Information/SCT013-050-0-50A-0-1V.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-050-0-50A-0-1V.pdf)
+- [Datasheets and Information/SCT013-060-0-60A-0-1V.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-060-0-60A-0-1V.pdf)
+- [Datasheets and Information/SCT013-100-100A-1V.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-100-100A-1V.pdf)
+- [Datasheets and Information/TMP102 Datasheet.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/TMP102%20Datasheet.pdf)
+- [Datasheets and Information/XBLW 24C64BN-XBLW EEPROM Datasheet.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/XBLW%2024C64BN-XBLW%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Datasheet.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Test Report.pdf](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Test%20Report.pdf)
 
 </details>
 
@@ -1050,6 +1950,76 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (64)</summary>
+
+- [Certification/25092203-0\_Espressif\_ESP32-C5-WROOM-1U\_19\_CRT.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/25092203-0_Espressif_ESP32-C5-WROOM-1U_19_CRT.pdf)
+- [Certification/Critical Safety Certification.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/Critical%20Safety%20Certification.pdf)
+- [Certification/E22-900M22S FCC.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/E22-900M22S%20FCC.pdf)
+- [Certification/E22-900M22S-CE-Report EN300220+Appendix.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/E22-900M22S-CE-Report%20EN300220%2BAppendix.pdf)
+- [Certification/E22-900M22S-CE-Report-EN 62368-1.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/E22-900M22S-CE-Report-EN%2062368-1.pdf)
+- [Certification/E22-900M22S-CE-Report-EN301 489.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/E22-900M22S-CE-Report-EN301%20489.pdf)
+- [Certification/E22-900M22S-CE-Report-Ebyte-EN62311.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/E22-900M22S-CE-Report-Ebyte-EN62311.pdf)
+- [Certification/E22-900M22S-CE.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/E22-900M22S-CE.pdf)
+- [Certification/ESP32-C5 modules BQB certificaiton - Qualified Product Details.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5%20modules%20BQB%20certificaiton%20-%20Qualified%20Product%20Details.pdf)
+- [Certification/ESP32-C5-WROOM-1 CE Certification.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1%20CE%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1 SRRC Certification.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1%20SRRC%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1U KCC.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1U%20KCC.pdf)
+- [Certification/ESP32-C5-WROOM-1U MIC 2484MHz Certification.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1U%20MIC%202484MHz%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1U MIC 5G Certification.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1U%20MIC%205G%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1U WFA.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1U%20WFA.pdf)
+- [Certification/EU Declaration of Conformity for Espressif Modules and Development Boards.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/EU%20Declaration%20of%20Conformity%20for%20Espressif%20Modules%20and%20Development%20Boards.pdf)
+- [Certification/Environmental Compliance Declaration for Espressif Products.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/Environmental%20Compliance%20Declaration%20for%20Espressif%20Products.pdf)
+- [Certification/KC Cert for ESP32-C5-WROOM-1\_2025.9.29.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/KC%20Cert%20for%20ESP32-C5-WROOM-1_2025.9.29.pdf)
+- [Certification/Microchip\_REACH\_Statement.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/Microchip_REACH_Statement.pdf)
+- [Certification/Microchip\_RoHS\_Certificate.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/Microchip_RoHS_Certificate.pdf)
+- [Certification/SN25C0297\_Espressif\_ESP32-C5-WROOM-1U\_EU-TEC.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SN25C0297_Espressif_ESP32-C5-WROOM-1U_EU-TEC.pdf)
+- [Datasheets and Information/AP63203WU-7 3v3 2A 32V Datasheet.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AP63203WU-7%203v3%202A%2032V%20Datasheet.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/Atmel M90E36A Datasheet (Annotated).pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel%20M90E36A%20Datasheet%20%28Annotated%29.pdf)
+- [Datasheets and Information/Atmel-46004-SE-M90E36A-Datasheet.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46004-SE-M90E36A-Datasheet.pdf)
+- [Datasheets and Information/Chipanalog CS485xx Datasheet Version1.03en.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Chipanalog%20CS485xx%20Datasheet%20Version1.03en.pdf)
+- [Datasheets and Information/DS3231SN Accurate RTC Datasheet.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DS3231SN%20Accurate%20RTC%20Datasheet.pdf)
+- [Datasheets and Information/DitroniX.net Lora Topology Overview.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20Lora%20Topology%20Overview.pdf)
+- [Datasheets and Information/DitroniX.net-Lora-Topology-Overview.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net-Lora-Topology-Overview.pdf)
+- [Datasheets and Information/E22-900M22S\_UserManual\_EN\_v1.4.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/E22-900M22S_UserManual_EN_v1.4.pdf)
+- [Datasheets and Information/E22-900MM22S Datasheet.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/E22-900MM22S%20Datasheet.pdf)
+- [Datasheets and Information/IPEM Plus AC Input.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20AC%20Input.pdf)
+- [Datasheets and Information/IPEM Plus ATM90E36 Registers.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20ATM90E36%20Registers.pdf)
+- [Datasheets and Information/IPEM Plus ESP32-C5 SX1262 E22-900M22S LoRa 1.2605.103 Schematic BLK.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20ESP32-C5%20SX1262%20E22-900M22S%20LoRa%201.2605.103%20Schematic%20BLK.pdf)
+- [Datasheets and Information/IPEM Plus ESP32-C5 SX1262 E22-900M22S LoRa 1.2605.103 Schematic.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20ESP32-C5%20SX1262%20E22-900M22S%20LoRa%201.2605.103%20Schematic.pdf)
+- [Datasheets and Information/IPEM Plus ESP32-C5 SX1262 E22-900M22S LoRa 1.2606.104P Schematic BLK.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20ESP32-C5%20SX1262%20E22-900M22S%20LoRa%201.2606.104P%20Schematic%20BLK.pdf)
+- [Datasheets and Information/IPEM Plus ESP32-C5 SX1262 E22-900M22S LoRa 1.2606.104P Schematic.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20ESP32-C5%20SX1262%20E22-900M22S%20LoRa%201.2606.104P%20Schematic.pdf)
+- [Datasheets and Information/Microchip Platform Energy Monitors.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Microchip%20Platform%20Energy%20Monitors.pdf)
+- [Datasheets and Information/Microchip-ATM90E3x Brochure.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Microchip-ATM90E3x%20Brochure.pdf)
+- [Datasheets and Information/Non\_intrusive\_load\_monitoring\_using\_high\_frequency\_measurements\_and\_machine\_learning.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Non_intrusive_load_monitoring_using_high_frequency_measurements_and_machine_learning.pdf)
+- [Datasheets and Information/OPCT16AL Datasheet.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/OPCT16AL%20Datasheet.pdf)
+- [Datasheets and Information/P24C64C EEPROM Datasheet.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/P24C64C%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/PA320xNL\_Series\_DS.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PA320xNL_Series_DS.pdf)
+- [Datasheets and Information/PC817C Opto Datasheet.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PC817C%20Opto%20Datasheet.pdf)
+- [Datasheets and Information/Rogowski MRC 16 24 36 Datasheet.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Rogowski%20MRC%2016%2024%2036%20Datasheet.pdf)
+- [Datasheets and Information/SCT013-000-100A-50mA.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-000-100A-50mA.pdf)
+- [Datasheets and Information/SCT013-005-0-5A-0-1V.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-005-0-5A-0-1V.pdf)
+- [Datasheets and Information/SCT013-010-0-10A-0-1V.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-010-0-10A-0-1V.pdf)
+- [Datasheets and Information/SCT013-015-0-15A-0-1V.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-015-0-15A-0-1V.pdf)
+- [Datasheets and Information/SCT013-020-0-20A-0-1V.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-020-0-20A-0-1V.pdf)
+- [Datasheets and Information/SCT013-025-0-25A-0-1V.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-025-0-25A-0-1V.pdf)
+- [Datasheets and Information/SCT013-030-0-30A-0-1V.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-030-0-30A-0-1V.pdf)
+- [Datasheets and Information/SCT013-050-0-50A-0-1V.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-050-0-50A-0-1V.pdf)
+- [Datasheets and Information/SCT013-060-0-60A-0-1V.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-060-0-60A-0-1V.pdf)
+- [Datasheets and Information/SCT013-100-100A-1V.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-100-100A-1V.pdf)
+- [Datasheets and Information/TMP102 Temperature Sensor Datasheet.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/TMP102%20Temperature%20Sensor%20Datasheet.pdf)
+- [Datasheets and Information/TMP102AIDRLT Digital Temperature Sensor.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/TMP102AIDRLT%20Digital%20Temperature%20Sensor.pdf)
+- [Datasheets and Information/WS2811 Datasheet.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/WS2811%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Datasheet.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Test Report.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Test%20Report.pdf)
+- [Datasheets and Information/esp-idf-en-v5.3-esp32c5 Programming.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/esp-idf-en-v5.3-esp32c5%20Programming.pdf)
+- [Datasheets and Information/esp32-c5-wroom-1\_wroom-1u\_datasheet\_en.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/esp32-c5-wroom-1_wroom-1u_datasheet_en.pdf)
+- [Datasheets and Information/esp32-c5\_datasheet\_en.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/esp32-c5_datasheet_en.pdf)
+- [DitroniX.net-Lora-Topology-Overview.pdf](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/DitroniX.net-Lora-Topology-Overview.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (29)</summary>
 
 - [24C64 EEPROM](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/24C64-EEPROM)
@@ -1105,6 +2075,44 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (32)</summary>
+
+- [Certification/ESP32-S3 Module BQB Certification.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-S3%20Module%20BQB%20Certification.pdf)
+- [Certification/ESP32-S3-WROOM-1U CE Certification.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-S3-WROOM-1U%20CE%20Certification.pdf)
+- [Certification/ESP32-S3-WROOM-1U FCC Certification.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-S3-WROOM-1U%20FCC%20Certification.pdf)
+- [Certification/ESP32-S3-WROOM-1U IC Certification.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-S3-WROOM-1U%20IC%20Certification.pdf)
+- [Certification/ESP32-S3-WROOM-1U SRRC.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-S3-WROOM-1U%20SRRC.pdf)
+- [Certification/ESP32-S3-WROOM-1U WFA Certification.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-S3-WROOM-1U%20WFA%20Certification.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/Atmel M90E36A Datasheet (Annotated).pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel%20M90E36A%20Datasheet%20%28Annotated%29.pdf)
+- [Datasheets and Information/Atmel-46004-SE-M90E36A-Datasheet.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46004-SE-M90E36A-Datasheet.pdf)
+- [Datasheets and Information/Chipanalog CS485xx Datasheet Version1.03en.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Chipanalog%20CS485xx%20Datasheet%20Version1.03en.pdf)
+- [Datasheets and Information/DS3231SN Accurate RTC Datasheet.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DS3231SN%20Accurate%20RTC%20Datasheet.pdf)
+- [Datasheets and Information/IPEM S3-AI ATM90E36 Registers.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20S3-AI%20ATM90E36%20Registers.pdf)
+- [Datasheets and Information/Non\_intrusive\_load\_monitoring\_using\_high\_frequency\_measurements\_and\_machine\_learning.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Non_intrusive_load_monitoring_using_high_frequency_measurements_and_machine_learning.pdf)
+- [Datasheets and Information/P24C64C EEPROM Datasheet.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/P24C64C%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/PA320xNL\_Series\_DS.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PA320xNL_Series_DS.pdf)
+- [Datasheets and Information/PC817C Opto Datasheet.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PC817C%20Opto%20Datasheet.pdf)
+- [Datasheets and Information/Rogowski MRC 16 24 36 Datasheet.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Rogowski%20MRC%2016%2024%2036%20Datasheet.pdf)
+- [Datasheets and Information/SCT013-000-100A-50mA.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-000-100A-50mA.pdf)
+- [Datasheets and Information/SCT013-005-0-5A-0-1V.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-005-0-5A-0-1V.pdf)
+- [Datasheets and Information/SCT013-010-0-10A-0-1V.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-010-0-10A-0-1V.pdf)
+- [Datasheets and Information/SCT013-015-0-15A-0-1V.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-015-0-15A-0-1V.pdf)
+- [Datasheets and Information/SCT013-020-0-20A-0-1V.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-020-0-20A-0-1V.pdf)
+- [Datasheets and Information/SCT013-025-0-25A-0-1V.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-025-0-25A-0-1V.pdf)
+- [Datasheets and Information/SCT013-030-0-30A-0-1V.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-030-0-30A-0-1V.pdf)
+- [Datasheets and Information/SCT013-050-0-50A-0-1V.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-050-0-50A-0-1V.pdf)
+- [Datasheets and Information/SCT013-060-0-60A-0-1V.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-060-0-60A-0-1V.pdf)
+- [Datasheets and Information/SCT013-100-100A-1V.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-100-100A-1V.pdf)
+- [Datasheets and Information/TMP102 Temperature Sensor Datasheet.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/TMP102%20Temperature%20Sensor%20Datasheet.pdf)
+- [Datasheets and Information/TMP102AIDRLT Digital Temperature Sensor.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/TMP102AIDRLT%20Digital%20Temperature%20Sensor.pdf)
+- [Datasheets and Information/W5500 Datasheet v1.10.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/W5500%20Datasheet%20v1.10.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Datasheet.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Test Report.pdf](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Test%20Report.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (21)</summary>
 
 - [24C64 EEPROM](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/24C64-EEPROM)
@@ -1151,6 +2159,59 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (47)</summary>
+
+- [Certification/25092203-0\_Espressif\_ESP32-C5-WROOM-1U\_19\_CRT.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/25092203-0_Espressif_ESP32-C5-WROOM-1U_19_CRT.pdf)
+- [Certification/Critical Safety Certification.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/Critical%20Safety%20Certification.pdf)
+- [Certification/ESP32-C5 modules BQB certificaiton - Qualified Product Details.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5%20modules%20BQB%20certificaiton%20-%20Qualified%20Product%20Details.pdf)
+- [Certification/ESP32-C5-WROOM-1 CE Certification.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1%20CE%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1 SRRC Certification.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1%20SRRC%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1U KCC.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1U%20KCC.pdf)
+- [Certification/ESP32-C5-WROOM-1U MIC 2484MHz Certification.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1U%20MIC%202484MHz%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1U MIC 5G Certification.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1U%20MIC%205G%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1U WFA.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/ESP32-C5-WROOM-1U%20WFA.pdf)
+- [Certification/EU Declaration of Conformity for Espressif Modules and Development Boards.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/EU%20Declaration%20of%20Conformity%20for%20Espressif%20Modules%20and%20Development%20Boards.pdf)
+- [Certification/Environmental Compliance Declaration for Espressif Products.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/Environmental%20Compliance%20Declaration%20for%20Espressif%20Products.pdf)
+- [Certification/KC Cert for ESP32-C5-WROOM-1\_2025.9.29.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/KC%20Cert%20for%20ESP32-C5-WROOM-1_2025.9.29.pdf)
+- [Certification/Microchip\_REACH\_Statement.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/Microchip_REACH_Statement.pdf)
+- [Certification/Microchip\_RoHS\_Certificate.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/Microchip_RoHS_Certificate.pdf)
+- [Certification/SN25C0297\_Espressif\_ESP32-C5-WROOM-1U\_EU-TEC.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Certification/SN25C0297_Espressif_ESP32-C5-WROOM-1U_EU-TEC.pdf)
+- [Datasheets and Information/AP63203WU-7 3v3 2A 32V Datasheet.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AP63203WU-7%203v3%202A%2032V%20Datasheet.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/Atmel M90E32AS Datasheet (Annotated).pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel%20M90E32AS%20Datasheet%20%28Annotated%29.pdf)
+- [Datasheets and Information/Atmel-46003-SE-M90E32AS-Datasheet.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46003-SE-M90E32AS-Datasheet.pdf)
+- [Datasheets and Information/Atmel-46004-SE-M90E36A-Datasheet.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46004-SE-M90E36A-Datasheet.pdf)
+- [Datasheets and Information/Atmel-46103-SE-M90E32AS-ApplicationNote.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Atmel-46103-SE-M90E32AS-ApplicationNote.pdf)
+- [Datasheets and Information/Chipanalog CS485xx Datasheet Version1.03en.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Chipanalog%20CS485xx%20Datasheet%20Version1.03en.pdf)
+- [Datasheets and Information/IPEM SIX AC Input.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20AC%20Input.pdf)
+- [Datasheets and Information/IPEM SIX ATM90E32 Registers.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20ATM90E32%20Registers.pdf)
+- [Datasheets and Information/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic BLK.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20ESP32-C5-WROOM-1-N8R8%20ATM90E32AS%201.2607.102%20Schematic%20BLK.pdf)
+- [Datasheets and Information/IPEM SIX ESP32-C5-WROOM-1-N8R8 ATM90E32AS 1.2607.102 Schematic.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20ESP32-C5-WROOM-1-N8R8%20ATM90E32AS%201.2607.102%20Schematic.pdf)
+- [Datasheets and Information/Microchip-ATM90E3x Brochure.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Microchip-ATM90E3x%20Brochure.pdf)
+- [Datasheets and Information/Non\_intrusive\_load\_monitoring\_using\_high\_frequency\_measurements\_and\_machine\_learning.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Non_intrusive_load_monitoring_using_high_frequency_measurements_and_machine_learning.pdf)
+- [Datasheets and Information/P24C64C EEPROM Datasheet.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/P24C64C%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/PC817C Opto Datasheet.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PC817C%20Opto%20Datasheet.pdf)
+- [Datasheets and Information/SCT013-000-100A-50mA.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-000-100A-50mA.pdf)
+- [Datasheets and Information/SCT013-005-0-5A-0-1V.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-005-0-5A-0-1V.pdf)
+- [Datasheets and Information/SCT013-010-0-10A-0-1V.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-010-0-10A-0-1V.pdf)
+- [Datasheets and Information/SCT013-015-0-15A-0-1V.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-015-0-15A-0-1V.pdf)
+- [Datasheets and Information/SCT013-020-0-20A-0-1V.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-020-0-20A-0-1V.pdf)
+- [Datasheets and Information/SCT013-025-0-25A-0-1V.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-025-0-25A-0-1V.pdf)
+- [Datasheets and Information/SCT013-030-0-30A-0-1V.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-030-0-30A-0-1V.pdf)
+- [Datasheets and Information/SCT013-050-0-50A-0-1V.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-050-0-50A-0-1V.pdf)
+- [Datasheets and Information/SCT013-060-0-60A-0-1V.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-060-0-60A-0-1V.pdf)
+- [Datasheets and Information/SCT013-100-100A-1V.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-100-100A-1V.pdf)
+- [Datasheets and Information/TMP102 Temperature Sensor Datasheet.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/TMP102%20Temperature%20Sensor%20Datasheet.pdf)
+- [Datasheets and Information/TMP102AIDRLT Digital Temperature Sensor.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/TMP102AIDRLT%20Digital%20Temperature%20Sensor.pdf)
+- [Datasheets and Information/WS2811 Datasheet.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/WS2811%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Datasheet.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Test Report.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Test%20Report.pdf)
+- [Datasheets and Information/esp-idf-en-v5.3-esp32c5 Programming.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/esp-idf-en-v5.3-esp32c5%20Programming.pdf)
+- [Datasheets and Information/esp32-c5-wroom-1\_wroom-1u\_datasheet\_en.pdf](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/esp32-c5-wroom-1_wroom-1u_datasheet_en.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (21)</summary>
 
 - [24C64 EEPROM](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/24C64-EEPROM)
@@ -1186,6 +2247,14 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 
 - [Code/README.md](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/blob/main/Code/README.md)
 - [README.md](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (2)</summary>
+
+- [Datasheets and Information/DitroniX.net Power Energy Monitor Boards SDK Overview.pdf](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/blob/main/Datasheets%20and%20Information/DitroniX.net%20Power%20Energy%20Monitor%20Boards%20SDK%20Overview.pdf)
+- [Datasheets and Information/IPEX Expansion Interface Board IO 1.2306.101 - Beta Schematic.pdf](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/blob/main/Datasheets%20and%20Information/IPEX%20Expansion%20Interface%20Board%20IO%201.2306.101%20-%20Beta%20Schematic.pdf)
 
 </details>
 
@@ -1236,6 +2305,29 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Datasheets and Information/README.md](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Datasheets%20and%20Information/README.md)
 - [DitroniX.net Board Versions and Revisions.txt](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/DitroniX.net%20Board%20Versions%20and%20Revisions.txt)
 - [README.md](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (17)</summary>
+
+- [Certification/19AC095LP\_深圳市安信可 (電信管制射頻器材型式認證證明)(Ver.04) r3.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Certification/19AC095LP_%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%AE%89%E4%BF%A1%E5%8F%AF%20%28%E9%9B%BB%E4%BF%A1%E7%AE%A1%E5%88%B6%E5%B0%84%E9%A0%BB%E5%99%A8%E6%9D%90%E5%9E%8B%E5%BC%8F%E8%AA%8D%E8%AD%89%E8%AD%89%E6%98%8E%29%28Ver.04%29%20r3.pdf)
+- [Certification/Certificado de Homologação Anatel ESP-12F.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Certification/Certificado%20de%20Homologa%C3%A7%C3%A3o%20Anatel%20ESP-12F.pdf)
+- [Certification/ESP-12F SRRC.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Certification/ESP-12F%20SRRC.pdf)
+- [Certification/ESP-12F\_CE.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Certification/ESP-12F_CE.pdf)
+- [Certification/ESP-12F\_FCC.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Certification/ESP-12F_FCC.pdf)
+- [Certification/ESP-12F\_IC.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Certification/ESP-12F_IC.pdf)
+- [Certification/ESP-12F\_RoHS\_Declarations.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Certification/ESP-12F_RoHS_Declarations.pdf)
+- [Certification/ESP-12S\_CE.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Certification/ESP-12S_CE.pdf)
+- [Certification/ESP-12S\_FCC.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Certification/ESP-12S_FCC.pdf)
+- [Certification/ESP-12S\_SRRC.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Certification/ESP-12S_SRRC.pdf)
+- [Certification/ESP8266EX Alibaba Cloud IoT Technical Certification.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Certification/ESP8266EX%20Alibaba%20Cloud%20IoT%20Technical%20Certification.pdf)
+- [Certification/SHEB32\_JP\_Cert.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Certification/SHEB32_JP_Cert.pdf)
+- [Certification/\[ESP-12F\]\_필증.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Certification/%5BESP-12F%5D_%ED%95%84%EC%A6%9D.pdf)
+- [Datasheets and Information/AP63203WU-7 3v3 2A 32V Datasheet.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Datasheets%20and%20Information/AP63203WU-7%203v3%202A%2032V%20Datasheet.pdf)
+- [Datasheets and Information/Ai-Thinker ESP-12S Datasheet.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Datasheets%20and%20Information/Ai-Thinker%20ESP-12S%20Datasheet.pdf)
+- [Datasheets and Information/CH340 USB UART Interface Datasheet.PDF](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Datasheets%20and%20Information/CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [Datasheets and Information/L6205 DMOS Dual Full Bridge 52V 5.6A Datasheet.pdf](https://github.com/DitroniX/LMIC-Linear-Motor-IoT-Controller/blob/main/Datasheets%20and%20Information/L6205%20DMOS%20Dual%20Full%20Bridge%2052V%205.6A%20Datasheet.pdf)
 
 </details>
 
@@ -1308,6 +2400,15 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (3)</summary>
+
+- [Datasheets and Information/PCA9671 Datasheet.pdf](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/blob/main/Datasheets%20and%20Information/PCA9671%20Datasheet.pdf)
+- [Datasheets and Information/PGEZ PCA9671 GPIO Expander Zero 1.2504.103 Schematic.pdf](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/blob/main/Datasheets%20and%20Information/PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2504.103%20Schematic.pdf)
+- [Datasheets and Information/PGEZ PCA9671 GPIO Expander Zero Overview.pdf](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/blob/main/Datasheets%20and%20Information/PGEZ%20PCA9671%20GPIO%20Expander%20Zero%20Overview.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (7)</summary>
 
 - [Home](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/wiki)
@@ -1332,6 +2433,36 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Datasheets and Information/README.md](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Datasheets%20and%20Information/README.md)
 - [DitroniX.net Board Versions and Revisions.txt](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/DitroniX.net%20Board%20Versions%20and%20Revisions.txt)
 - [README.md](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (24)</summary>
+
+- [Certification/ESP-WROOM-32 BQB Certification.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Certification/ESP-WROOM-32%20BQB%20Certification.pdf)
+- [Certification/ESP-WROOM-32 FCC (BT) Certification.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Certification/ESP-WROOM-32%20FCC%20%28BT%29%20Certification.pdf)
+- [Certification/ESP-WROOM-32 FCC (Wi-Fi + BT4.0) Certification.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Certification/ESP-WROOM-32%20FCC%20%28Wi-Fi%20%2B%20BT4.0%29%20Certification.pdf)
+- [Certification/ESP-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Certification/ESP-WROOM-32%20SRRC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 & ESP-WROOM-32 MIC Certification.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Certification/ESP32-WROOM-32%20%26%20ESP-WROOM-32%20MIC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 IC Certification.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Certification/ESP32-WROOM-32%20IC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 NCC Certification.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Certification/ESP32-WROOM-32%20NCC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32 SRRC Certification.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Certification/ESP32-WROOM-32%20SRRC%20Certification.pdf)
+- [Certification/ESP32-WROOM-32\_Wi-Fi\_Certificate.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Certification/ESP32-WROOM-32_Wi-Fi_Certificate.pdf)
+- [Certification/Espressif Systems ESP32 B2006184 RED Appendix Final.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Certification/Espressif%20Systems%20ESP32%20B2006184%20RED%20Appendix%20Final.pdf)
+- [Certification/Espressif Systems ESP32 B2006184 RED Final.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Certification/Espressif%20Systems%20ESP32%20B2006184%20RED%20Final.pdf)
+- [Certification/Microchip\_REACH\_Statement.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Certification/Microchip_REACH_Statement.pdf)
+- [Certification/Microchip\_RoHS\_Certificate.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Certification/Microchip_RoHS_Certificate.pdf)
+- [Datasheets and Information/AD7606\_7606-6\_7606-4 Datasheet (Annotated).pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Datasheets%20and%20Information/AD7606_7606-6_7606-4%20Datasheet%20%28Annotated%29.pdf)
+- [Datasheets and Information/ADS7606 8CH Datasheet.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Datasheets%20and%20Information/ADS7606%208CH%20Datasheet.pdf)
+- [Datasheets and Information/AMS1117 Datasheet.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Datasheets%20and%20Information/AMS1117%20Datasheet.pdf)
+- [Datasheets and Information/AP63203WU-7 3v3 2A 32V Datasheet.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Datasheets%20and%20Information/AP63203WU-7%203v3%202A%2032V%20Datasheet.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/BWU.FL-IPEX Datasheet.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Datasheets%20and%20Information/BWU.FL-IPEX%20Datasheet.pdf)
+- [Datasheets and Information/CH340 USB UART Interface Datasheet.PDF](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Datasheets%20and%20Information/CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [Datasheets and Information/ESP32-WROOM-32E Datasheet.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Datasheets%20and%20Information/ESP32-WROOM-32E%20Datasheet.pdf)
+- [Datasheets and Information/LM2576HVS Datasheet.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Datasheets%20and%20Information/LM2576HVS%20Datasheet.pdf)
+- [Datasheets and Information/LM2576HVS-5.0\_TR Fixed 5V DC-DC Datasheet CH.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Datasheets%20and%20Information/LM2576HVS-5.0_TR%20Fixed%205V%20DC-DC%20Datasheet%20CH.pdf)
+- [Datasheets and Information/PVIM ESP32 AD7606 SDK 1.2304.101 Beta - Schematic.pdf](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/blob/main/Datasheets%20and%20Information/PVIM%20ESP32%20AD7606%20SDK%201.2304.101%20Beta%20-%20Schematic.pdf)
 
 </details>
 
@@ -1361,6 +2492,28 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (16)</summary>
+
+- [Certification/19AC095LP\_深圳市安信可 (電信管制射頻器材型式認證證明)(Ver.04) r3.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Certification/19AC095LP_%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%AE%89%E4%BF%A1%E5%8F%AF%20%28%E9%9B%BB%E4%BF%A1%E7%AE%A1%E5%88%B6%E5%B0%84%E9%A0%BB%E5%99%A8%E6%9D%90%E5%9E%8B%E5%BC%8F%E8%AA%8D%E8%AD%89%E8%AD%89%E6%98%8E%29%28Ver.04%29%20r3.pdf)
+- [Certification/Certificado de Homologação Anatel ESP-12F.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Certification/Certificado%20de%20Homologa%C3%A7%C3%A3o%20Anatel%20ESP-12F.pdf)
+- [Certification/ESP-12F SRRC.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Certification/ESP-12F%20SRRC.pdf)
+- [Certification/ESP-12F\_CE.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Certification/ESP-12F_CE.pdf)
+- [Certification/ESP-12F\_FCC.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Certification/ESP-12F_FCC.pdf)
+- [Certification/ESP-12F\_IC.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Certification/ESP-12F_IC.pdf)
+- [Certification/ESP-12F\_RoHS\_Declarations.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Certification/ESP-12F_RoHS_Declarations.pdf)
+- [Certification/ESP-12S\_CE.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Certification/ESP-12S_CE.pdf)
+- [Certification/ESP-12S\_FCC.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Certification/ESP-12S_FCC.pdf)
+- [Certification/ESP-12S\_SRRC.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Certification/ESP-12S_SRRC.pdf)
+- [Certification/ESP8266EX Alibaba Cloud IoT Technical Certification.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Certification/ESP8266EX%20Alibaba%20Cloud%20IoT%20Technical%20Certification.pdf)
+- [Certification/SHEB32\_JP\_Cert.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Certification/SHEB32_JP_Cert.pdf)
+- [Certification/\[ESP-12F\]\_필증.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Certification/%5BESP-12F%5D_%ED%95%84%EC%A6%9D.pdf)
+- [Datasheets and Information/AMS1117 Datasheet.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Datasheets%20and%20Information/AMS1117%20Datasheet.pdf)
+- [Datasheets and Information/Ai-Thinker ESP-12S Datasheet.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Datasheets%20and%20Information/Ai-Thinker%20ESP-12S%20Datasheet.pdf)
+- [Datasheets and Information/MCP1703A Datasheet.pdf](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/blob/main/Datasheets%20and%20Information/MCP1703A%20Datasheet.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (2)</summary>
 
 - [Home](https://github.com/DitroniX/RMIS-Remote-Monitoring-IoT-System/wiki)
@@ -1380,6 +2533,44 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Datasheets and Information/README.md](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/README.md)
 - [DitroniX.net Board Versions and Revisions.txt](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/DitroniX.net%20Board%20Versions%20and%20Revisions.txt)
 - [README.md](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (32)</summary>
+
+- [Certification/19AC095LP\_深圳市安信可 (電信管制射頻器材型式認證證明)(Ver.04) r3.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Certification/19AC095LP_%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%AE%89%E4%BF%A1%E5%8F%AF%20%28%E9%9B%BB%E4%BF%A1%E7%AE%A1%E5%88%B6%E5%B0%84%E9%A0%BB%E5%99%A8%E6%9D%90%E5%9E%8B%E5%BC%8F%E8%AA%8D%E8%AD%89%E8%AD%89%E6%98%8E%29%28Ver.04%29%20r3.pdf)
+- [Certification/Certificado de Homologação Anatel ESP-12F.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Certification/Certificado%20de%20Homologa%C3%A7%C3%A3o%20Anatel%20ESP-12F.pdf)
+- [Certification/ESP-12F SRRC.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Certification/ESP-12F%20SRRC.pdf)
+- [Certification/ESP-12F\_CE.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Certification/ESP-12F_CE.pdf)
+- [Certification/ESP-12F\_FCC.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Certification/ESP-12F_FCC.pdf)
+- [Certification/ESP-12F\_IC.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Certification/ESP-12F_IC.pdf)
+- [Certification/ESP-12F\_RoHS\_Declarations.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Certification/ESP-12F_RoHS_Declarations.pdf)
+- [Certification/ESP-12S\_CE.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Certification/ESP-12S_CE.pdf)
+- [Certification/ESP-12S\_FCC.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Certification/ESP-12S_FCC.pdf)
+- [Certification/ESP-12S\_SRRC.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Certification/ESP-12S_SRRC.pdf)
+- [Certification/ESP8266EX Alibaba Cloud IoT Technical Certification.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Certification/ESP8266EX%20Alibaba%20Cloud%20IoT%20Technical%20Certification.pdf)
+- [Certification/SHEB32\_JP\_Cert.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Certification/SHEB32_JP_Cert.pdf)
+- [Certification/\[ESP-12F\]\_필증.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Certification/%5BESP-12F%5D_%ED%95%84%EC%A6%9D.pdf)
+- [Datasheets and Information/AMS1117 Datasheet.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AMS1117%20Datasheet.pdf)
+- [Datasheets and Information/AT24C32-64 EEPROM Datasheet.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Datasheets and Information/Ai-Thinker ESP-12S Datasheet.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Ai-Thinker%20ESP-12S%20Datasheet.pdf)
+- [Datasheets and Information/CH340 USB UART Interface Datasheet.PDF](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [Datasheets and Information/MAX485-MAX1487-MAX491 Datasheet.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/MAX485-MAX1487-MAX491%20Datasheet.pdf)
+- [Datasheets and Information/MCP1703A Datasheet.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/MCP1703A%20Datasheet.pdf)
+- [Datasheets and Information/PMT280ENEA MOSFET.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/PMT280ENEA%20MOSFET.pdf)
+- [Datasheets and Information/SCT013-000-100A-50mA.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-000-100A-50mA.pdf)
+- [Datasheets and Information/SCT013-005-0-5A-0-1V.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-005-0-5A-0-1V.pdf)
+- [Datasheets and Information/SCT013-010-0-10A-0-1V.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-010-0-10A-0-1V.pdf)
+- [Datasheets and Information/SCT013-015-0-15A-0-1V.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-015-0-15A-0-1V.pdf)
+- [Datasheets and Information/SCT013-020-0-20A-0-1V.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-020-0-20A-0-1V.pdf)
+- [Datasheets and Information/SCT013-025-0-25A-0-1V.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-025-0-25A-0-1V.pdf)
+- [Datasheets and Information/SCT013-030-0-30A-0-1V.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-030-0-30A-0-1V.pdf)
+- [Datasheets and Information/SCT013-050-0-50A-0-1V.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-050-0-50A-0-1V.pdf)
+- [Datasheets and Information/SCT013-060-0-60A-0-1V.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-060-0-60A-0-1V.pdf)
+- [Datasheets and Information/SCT013-100-100A-1V.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SCT013-100-100A-1V.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Datasheet.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Datasheet.pdf)
+- [Datasheets and Information/YHDC SCT013 CT Current Clamp Test Report.pdf](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/YHDC%20SCT013%20CT%20Current%20Clamp%20Test%20Report.pdf)
 
 </details>
 
@@ -1425,6 +2616,33 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 </details>
 
 <details>
+<summary>PDFs (21)</summary>
+
+- [Certification/ESP32-C3-MIN-1 & ESP32-C3-WROOM-02 BQB Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MIN-1%20%26%20ESP32-C3-WROOM-02%20BQB%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 ACMA DoC.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1%20ACMA%20DoC.pdf)
+- [Certification/ESP32-C3-MINI-1 ANATEL Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1%20ANATEL%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 FCC Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1%20FCC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 IC Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1%20IC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 KCC Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1%20KCC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 NCC Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1%20NCC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 RSM DoC.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1%20RSM%20DoC.pdf)
+- [Certification/ESP32-C3-MINI-1 SIRIM Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1%20SIRIM%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 SRRC.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1%20SRRC.pdf)
+- [Certification/ESP32-C3-MINI-1 TELEC Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1%20TELEC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1 Wi-Fi Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1%20Wi-Fi%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1-CE Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1-CE%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1U CE Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1U%20CE%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1U FCC Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1U%20FCC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1U IC Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1U%20IC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1U KCC Certification.PDF](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1U%20KCC%20Certification.PDF)
+- [Certification/ESP32-C3-MINI-1U NCC Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1U%20NCC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1U SRRC Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1U%20SRRC%20Certification.pdf)
+- [Certification/ESP32-C3-MINI-1U TELEC Certification.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Certification/ESP32-C3-MINI-1U%20TELEC%20Certification.pdf)
+- [Datasheets and Information/VMAC PiHat - Matrix Configuration Sheet.pdf](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Datasheets%20and%20Information/VMAC%20PiHat%20-%20Matrix%20Configuration%20Sheet.pdf)
+
+</details>
+
+<details>
 <summary>Wiki pages (2)</summary>
 
 - [Home](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/wiki)
@@ -1444,6 +2662,28 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Code/README.md](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Code/README.md)
 - [Datasheets and Information/README.md](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Datasheets%20and%20Information/README.md)
 - [README.md](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (16)</summary>
+
+- [Certification/19AC095LP\_深圳市安信可 (電信管制射頻器材型式認證證明)(Ver.04) r3.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Certification/19AC095LP_%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%AE%89%E4%BF%A1%E5%8F%AF%20%28%E9%9B%BB%E4%BF%A1%E7%AE%A1%E5%88%B6%E5%B0%84%E9%A0%BB%E5%99%A8%E6%9D%90%E5%9E%8B%E5%BC%8F%E8%AA%8D%E8%AD%89%E8%AD%89%E6%98%8E%29%28Ver.04%29%20r3.pdf)
+- [Certification/Certificado de Homologação Anatel ESP-12F.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Certification/Certificado%20de%20Homologa%C3%A7%C3%A3o%20Anatel%20ESP-12F.pdf)
+- [Certification/ESP-12F SRRC.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Certification/ESP-12F%20SRRC.pdf)
+- [Certification/ESP-12F\_CE.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Certification/ESP-12F_CE.pdf)
+- [Certification/ESP-12F\_FCC.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Certification/ESP-12F_FCC.pdf)
+- [Certification/ESP-12F\_IC.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Certification/ESP-12F_IC.pdf)
+- [Certification/ESP-12F\_RoHS\_Declarations.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Certification/ESP-12F_RoHS_Declarations.pdf)
+- [Certification/ESP-12S\_CE.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Certification/ESP-12S_CE.pdf)
+- [Certification/ESP-12S\_FCC.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Certification/ESP-12S_FCC.pdf)
+- [Certification/ESP-12S\_SRRC.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Certification/ESP-12S_SRRC.pdf)
+- [Certification/ESP8266EX Alibaba Cloud IoT Technical Certification.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Certification/ESP8266EX%20Alibaba%20Cloud%20IoT%20Technical%20Certification.pdf)
+- [Certification/SHEB32\_JP\_Cert.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Certification/SHEB32_JP_Cert.pdf)
+- [Certification/\[ESP-12F\]\_필증.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Certification/%5BESP-12F%5D_%ED%95%84%EC%A6%9D.pdf)
+- [Datasheets and Information/AP63203WU-7 3v3 2A 32V Datasheet.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Datasheets%20and%20Information/AP63203WU-7%203v3%202A%2032V%20Datasheet.pdf)
+- [Datasheets and Information/Ai-Thinker ESP-12S Datasheet.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Datasheets%20and%20Information/Ai-Thinker%20ESP-12S%20Datasheet.pdf)
+- [Datasheets and Information/L6205 DMOS Dual Full Bridge 52V 5.6A Datasheet.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/blob/main/Datasheets%20and%20Information/L6205%20DMOS%20Dual%20Full%20Bridge%2052V%205.6A%20Datasheet.pdf)
 
 </details>
 
@@ -1484,6 +2724,39 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Code/WREN BT Demo/WREN ESP32-C5 BLE Demo/README.md](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Code/WREN%20BT%20Demo/WREN%20ESP32-C5%20BLE%20Demo/README.md)
 - [Datasheets and Information/README.md](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/README.md)
 - [README.md](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/README.md)
+
+</details>
+
+<details>
+<summary>PDFs (27)</summary>
+
+- [Certification/25092203-0\_Espressif\_ESP32-C5-WROOM-1U\_19\_CRT.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/25092203-0_Espressif_ESP32-C5-WROOM-1U_19_CRT.pdf)
+- [Certification/Critical Safety Certification.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/Critical%20Safety%20Certification.pdf)
+- [Certification/E22-900M22S FCC.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/E22-900M22S%20FCC.pdf)
+- [Certification/E22-900M22S-CE-Report EN300220+Appendix.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/E22-900M22S-CE-Report%20EN300220%2BAppendix.pdf)
+- [Certification/E22-900M22S-CE-Report-EN 62368-1.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/E22-900M22S-CE-Report-EN%2062368-1.pdf)
+- [Certification/E22-900M22S-CE-Report-EN301 489.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/E22-900M22S-CE-Report-EN301%20489.pdf)
+- [Certification/E22-900M22S-CE-Report-Ebyte-EN62311.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/E22-900M22S-CE-Report-Ebyte-EN62311.pdf)
+- [Certification/E22-900M22S-CE.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/E22-900M22S-CE.pdf)
+- [Certification/ESP32-C5 modules BQB certificaiton - Qualified Product Details.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/ESP32-C5%20modules%20BQB%20certificaiton%20-%20Qualified%20Product%20Details.pdf)
+- [Certification/ESP32-C5-WROOM-1 CE Certification.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/ESP32-C5-WROOM-1%20CE%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1 SRRC Certification.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/ESP32-C5-WROOM-1%20SRRC%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1U KCC.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/ESP32-C5-WROOM-1U%20KCC.pdf)
+- [Certification/ESP32-C5-WROOM-1U MIC 2484MHz Certification.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/ESP32-C5-WROOM-1U%20MIC%202484MHz%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1U MIC 5G Certification.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/ESP32-C5-WROOM-1U%20MIC%205G%20Certification.pdf)
+- [Certification/ESP32-C5-WROOM-1U WFA.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/ESP32-C5-WROOM-1U%20WFA.pdf)
+- [Certification/EU Declaration of Conformity for Espressif Modules and Development Boards.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/EU%20Declaration%20of%20Conformity%20for%20Espressif%20Modules%20and%20Development%20Boards.pdf)
+- [Certification/Environmental Compliance Declaration for Espressif Products.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/Environmental%20Compliance%20Declaration%20for%20Espressif%20Products.pdf)
+- [Certification/KC Cert for ESP32-C5-WROOM-1\_2025.9.29.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/KC%20Cert%20for%20ESP32-C5-WROOM-1_2025.9.29.pdf)
+- [Certification/Microchip\_REACH\_Statement.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/Microchip_REACH_Statement.pdf)
+- [Certification/Microchip\_RoHS\_Certificate.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/Microchip_RoHS_Certificate.pdf)
+- [Certification/SN25C0297\_Espressif\_ESP32-C5-WROOM-1U\_EU-TEC.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Certification/SN25C0297_Espressif_ESP32-C5-WROOM-1U_EU-TEC.pdf)
+- [Code/WREN BT Demo/WREN BT Demo Operating Guide with Android Installation.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Code/WREN%20BT%20Demo/WREN%20BT%20Demo%20Operating%20Guide%20with%20Android%20Installation.pdf)
+- [Datasheets and Information/TCA6408A Datasheet.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/TCA6408A%20Datasheet.pdf)
+- [Datasheets and Information/WREN ESP32C5 1.2606.104 Schematic BLK.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20ESP32C5%201.2606.104%20Schematic%20BLK.pdf)
+- [Datasheets and Information/WREN ESP32C5 1.2606.104 Schematic.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20ESP32C5%201.2606.104%20Schematic.pdf)
+- [Datasheets and Information/WREN ESP32C5 1.2610.104 Schematic BK.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20ESP32C5%201.2610.104%20Schematic%20BK.pdf)
+- [Datasheets and Information/WREN ESP32C5 1.2610.104 Schematic.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20ESP32C5%201.2610.104%20Schematic.pdf)
 
 </details>
 
