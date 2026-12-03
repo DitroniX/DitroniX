@@ -2,6 +2,8 @@
 
 # DitroniX
 
+[![DitroniX energy monitoring and IoT boards with an animated waveform](Files/DitroniX-heartbeat-banner.gif)](https://ditronix.net/)
+
 Project repositories, documentation and code examples for smart energy monitoring, home automation and STEM.
 
 <p align="center"><a href="https://ditronix.net/pages/github" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/GitHub%20Browse%20Repositories.png" alt="Browse or search repositories" width="49%"></a> <a href="https://ditronix.net/pages/compare-mains-power-energy-monitors"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png" alt="Compare mains power energy monitors" width="49%"></a></p>
