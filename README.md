@@ -26,19 +26,19 @@ Open a board repository for its code, schematics, setup guides and issue tracker
 
 ## More boards and kits
 
-## Energy monitoring
+### Energy monitoring
 
 <p align="center"><a href="https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/main/Datasheets%20and%20Information/IPEM%20NBIoT-%20Overview.png" alt="IPEM NB-IoT" width="49%"></a> <a href="https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/main/Datasheets%20and%20Information/IPEM%20Plus%20-%20Overview.png" alt="IPEM Plus" width="49%"></a></p>
 
 <p align="center"><a href="https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor"><img src="https://raw.githubusercontent.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/main/Datasheets%20and%20Information/EPEM%20-%20Ethernet%20Power%20Energy%20Monitor%20Preview.png" alt="EPEM" width="49%"></a> <a href="https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Overview.png" alt="IPEM PiHat" width="49%"></a></p>
 
-## Automation and control
+### Automation and control
 
 <p align="center"><a href="https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay"><img src="https://raw.githubusercontent.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/main/Datasheets%20and%20Information/ESPKite%20Family%20-%20Feature.png" alt="ESPKite" width="49%"></a> <a href="https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN"><img src="https://raw.githubusercontent.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/main/Datasheets%20and%20Information/ESPKnack%20-%20Feature%2016-9.png" alt="ESPKnack" width="49%"></a></p>
 
 <p align="center"><a href="https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD"><img src="https://raw.githubusercontent.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/main/Datasheets%20and%20Information/Display%20User%20Panel%20-%20Features.png" alt="Display User Panel" width="49%"></a> <a href="https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation"><img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Datasheets%20and%20Information/WREN%20-%20Board.png" alt="WREN" width="49%"></a></p>
 
-## Environmental monitoring and development
+### Environmental monitoring and development
 
 <p align="center"><a href="https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station"><img src="https://raw.githubusercontent.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/main/Datasheets%20and%20Information/AQIL%20-%20ESP32-C6%20SX1262%20LoRa%20Air%20Quality%20Monitor%20IoT%20Weather%20Station.png" alt="AQIL" width="49%"></a> <a href="https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station"><img src="https://raw.githubusercontent.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/main/Datasheets%20and%20Information/AQIX%20Features.png" alt="AQIX" width="49%"></a></p>
 
