@@ -16,9 +16,9 @@ Project repositories, documentation and code examples for smart energy monitorin
 
 ## Documentation and community
 
-[Browse the documentation sitemap](SITEMAP.md)
+[Browse the documentation sitemap](https://ditronix.github.io/sitemap.html)
 
-<p align="center"><a href="https://github.com/DitroniX/DitroniX/wiki"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/GitHub%20WiKi.png" alt="Wiki and tutorials" width="49%"></a> <a href="https://github.com/DitroniX/Home-Assistant-Dev"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Home%20Assistant%20-ESPHome%20Integration.png" alt="Home Assistant and ESPHome" width="49%"></a></p>
+<p align="center"><a href="https://ditronix.github.io/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/GitHub%20WiKi.png" alt="Wiki and tutorials" width="49%"></a> <a href="https://github.com/DitroniX/Home-Assistant-Dev"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Home%20Assistant%20-ESPHome%20Integration.png" alt="Home Assistant and ESPHome" width="49%"></a></p>
 
 <p align="center"><a href="https://github.com/DitroniX/DitroniX/discussions/categories/general"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/GitHub%20DIscussions%20General.png" alt="General discussions" width="49%"></a> <a href="https://github.com/DitroniX/DitroniX/discussions"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/GitHub%20Discussions.png" alt="Community discussions" width="49%"></a></p>
 
