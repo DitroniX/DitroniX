@@ -10,6 +10,10 @@ Project repositories, documentation and code examples for smart energy monitorin
 
 <p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay store" width="49%"></a></p>
 
+## Product brochures
+
+[IPEM S3-AI](https://ditronix.github.io/projects/ipem-s3-ai/brochure/) · [IPEM SIX](https://ditronix.github.io/projects/ipem-six/brochure/) · [IPEM Plus](https://ditronix.github.io/projects/ipem-plus/brochure/) · [IPEM NB-IoT](https://ditronix.github.io/projects/ipem-nb-iot/brochure/) · [IPEM PiHat](https://ditronix.github.io/projects/ipem-pihat/brochure/) · [EPEM](https://ditronix.github.io/projects/epem/brochure/) · [WREN C5](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/)
+
 ## Documentation and community
 
 [Browse the documentation sitemap](SITEMAP.md)
