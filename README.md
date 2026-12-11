@@ -12,7 +12,7 @@ Project repositories, documentation and code examples for smart energy monitorin
 
 ## Product brochures
 
-[IPEM S3-AI](https://ditronix.github.io/projects/ipem-s3-ai/brochure/) · [IPEM SIX](https://ditronix.github.io/projects/ipem-six/brochure/) · [IPEM Plus](https://ditronix.github.io/projects/ipem-plus/brochure/) · [IPEM NB-IoT](https://ditronix.github.io/projects/ipem-nb-iot/brochure/) · [IPEM PiHat](https://ditronix.github.io/projects/ipem-pihat/brochure/) · [EPEM](https://ditronix.github.io/projects/epem/brochure/) · [WREN C5](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/)
+[IPEM S3-AI](https://ditronix.github.io/projects/ipem-s3-ai/brochure/) · [IPEM SIX](https://ditronix.github.io/projects/ipem-six/brochure/) · [IPEM Plus](https://ditronix.github.io/projects/ipem-plus/brochure/) · [IPEM NB-IoT](https://ditronix.github.io/projects/ipem-nb-iot/brochure/) · [IPEM PiHat](https://ditronix.github.io/projects/ipem-pihat/brochure/) · [EPEM](https://ditronix.github.io/projects/epem/brochure/) · [WREN C5](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/) · [ESPKite](https://ditronix.github.io/projects/espkite/brochure/)
 
 ## Documentation and community
 
@@ -38,7 +38,7 @@ Open a board repository for its code, schematics, setup guides and issue tracker
 
 ### Automation and control
 
-<p align="center"><a href="https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay"><img src="https://raw.githubusercontent.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/main/Datasheets%20and%20Information/ESPKite%20Family%20-%20Feature.png" alt="ESPKite" width="49%"></a> <a href="https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN"><img src="https://raw.githubusercontent.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/main/Datasheets%20and%20Information/ESPKnack%20-%20Feature%2016-9.png" alt="ESPKnack" width="49%"></a></p>
+<p align="center"><a href="https://ditronix.github.io/projects/espkite/brochure/"><img src="https://raw.githubusercontent.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/main/Datasheets%20and%20Information/ESPKite%20Family%20-%20Feature.png" alt="ESPKite" width="49%"></a> <a href="https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN"><img src="https://raw.githubusercontent.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/main/Datasheets%20and%20Information/ESPKnack%20-%20Feature%2016-9.png" alt="ESPKnack" width="49%"></a></p>
 
 <p align="center"><a href="https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD"><img src="https://raw.githubusercontent.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/main/Datasheets%20and%20Information/Display%20User%20Panel%20-%20Features.png" alt="Display User Panel" width="49%"></a> <a href="https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/"><img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Datasheets%20and%20Information/WREN%20-%20Board.png" alt="WREN" width="49%"></a></p>
 
