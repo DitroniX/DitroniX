@@ -1,0 +1,46 @@
+# Declarations of Conformity
+
+## Products
+
+| Product | Declaration of conformity |
+| --- | --- |
+| EPEM E32 | [EPEM E32 declaration (2025)](EPEM%20E32%20DoC%202025.pdf) |
+| EPEM E36 | [EPEM E36 declaration (2025)](EPEM%20E36%20DoC%202025.pdf) |
+| ESPuno Pi Zero INT | Issued PDF pending |
+| ESPuno Pi Zero U.FL | Issued PDF pending |
+
+## Antennas and accessories
+
+| Product | Declaration of conformity |
+| --- | --- |
+| FPC3710 MHF3 2.4 GHz | [FPC3710 MHF3 declaration (2026)](FPC3710%20MHF3%202.4GHz%20DoC%202026.pdf) |
+
+
+This declaration covers the FPC3710 antenna. Refer to it for ESP32-C6 board variants fitted with an MHF3 external antenna connector when using this antenna at 2.4 GHz.
+
+### Related board documentation
+
+- [EPEM E32 and E36](https://docs.ditronix.net/projects/epem/)
+- [ESPKite](https://docs.ditronix.net/projects/espkite/)
+- [ESPKnack](https://docs.ditronix.net/projects/espknack/)
+- [ESPRanger](https://docs.ditronix.net/projects/espranger/)
+- [ESPuno Pi Zero U.FL](https://docs.ditronix.net/projects/espuno-pi-zero/)
+- [LPEM](https://docs.ditronix.net/projects/lpem/)
+
+## Supplier compliance documents
+
+These references cover the modules or components identified by the supplier. See the product table above for DitroniX product declarations.
+
+### Espressif modules
+
+- [EU Declaration of Conformity for Espressif Modules and Development Boards](EU%20Declaration%20of%20Conformity%20for%20Espressif%20Modules%20and%20Development%20Boards.pdf) · [Espressif current publication](https://documentation.espressif.com/EU%20Declaration%20of%20Conformity%20for%20Espressif%20Modules%20and%20Development%20Boards.pdf)
+- [Espressif Environmental Compliance Declaration](Environmental%20Compliance%20Declaration%20for%20Espressif%20Products.pdf) · [Espressif current publication](https://documentation.espressif.com/Environmental_Compliance_Declaration_for_Espressif_Products.pdf). Includes RoHS and REACH.
+
+### SIMCom SIM7070G
+
+- [SIM7070G manufacturer downloads](https://en.simcom.com/product/SIM7070G.html) — certification and environmental documents. Check the model listed on each document.
+- [EU type-examination certificate for SIM7070G and SIM7070G-PCIE](https://dfimg.dfrobot.com/wiki/21111/DFR0572_sim7070g-nb-iot-cat-m-gnss-communication-board_ce_V1.0.pdf) — issued by Eurofins.
+
+### Zhongkewei ATGM336H-5NR32 GNSS receiver
+
+- [ATGM336H-5NR32 supplier listing](https://www.lcsc.com/product-detail/Satellite-Positioning-Modules_ZHONGKEWEI-ATGM336H-5NR32_C5117921.html) — includes RoHS information.
