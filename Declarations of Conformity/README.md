@@ -53,3 +53,12 @@ These supplier documents cover the PCB samples identified in the reports. Use th
 - [RoHS Certificate of Conformity](https://rs.jlcpcb.com/static/file/rohs-certificate-of-conformity.pdf)
 - [REACH SVHC test report](https://rs.jlcpcb.com/static/file/reach-svhc-compliance.pdf)
 - [JLCPCB Certification Centre](https://jlcpcb.com/certifications)
+
+### Component distributors
+
+Use the manufacturer part number and production bill of materials to locate the supplier records that apply to each fitted component. See [JLCPCB fabrication evidence](#jlcpcb) for the separate PCB records.
+
+- [LCSC Electronics](https://www.lcsc.com/blog/directives-on-hazardous-substances-rohs-and-reach/) — RoHS and REACH guidance. Check the manufacturer documentation for the individual part.
+- [Mouser Electronics](https://www.mouser.com/en/esg-environmental/) — supplier environmental information and part-level RoHS and REACH records where available.
+- [DigiKey](https://www.digikey.com/en/resources/environmental/sustainability) — RoHS and REACH information and product-level status indicators.
+- [Farnell](https://uk.farnell.com/quality-legislation-and-environment/rohs) — product-level RoHS and REACH status and downloadable compliance certificates where available.
