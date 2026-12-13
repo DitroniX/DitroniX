@@ -1,6 +1,6 @@
-# Declarations of Conformity
+# Compliance documents
 
-## Products
+## Product declarations of conformity
 
 | Product | Declaration of conformity |
 | --- | --- |
