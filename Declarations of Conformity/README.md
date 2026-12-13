@@ -4,10 +4,10 @@
 
 | Product | Declaration of conformity |
 | --- | --- |
-| EPEM E32 | [EPEM E32 declaration (2025)](EPEM%20E32%20DoC%202025.pdf) |
-| EPEM E36 | [EPEM E36 declaration (2025)](EPEM%20E36%20DoC%202025.pdf) |
-| ESPuno Pi Zero INT | Issued PDF pending |
-| ESPuno Pi Zero U.FL | Issued PDF pending |
+| [EPEM E32](https://docs.ditronix.net/code/EPEM-Ethernet-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [EPEM E32 declaration (2025)](EPEM%20E32%20DoC%202025.pdf) |
+| [EPEM E36](https://docs.ditronix.net/code/EPEM-Ethernet-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [EPEM E36 declaration (2025)](EPEM%20E36%20DoC%202025.pdf) |
+| [ESPuno Pi Zero INT](https://docs.ditronix.net/code/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/Certification/) | Issued PDF pending |
+| [ESPuno Pi Zero U.FL](https://docs.ditronix.net/code/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/Certification/) | Issued PDF pending |
 
 ## Antennas and accessories
 
