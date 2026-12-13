@@ -7,8 +7,8 @@
 | [EPEM E32](https://docs.ditronix.net/code/EPEM-Ethernet-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [EPEM E32 declaration (2025)](EPEM%20E32%20DoC%202025.pdf) |
 | [EPEM E36](https://docs.ditronix.net/code/EPEM-Ethernet-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [EPEM E36 declaration (2025)](EPEM%20E36%20DoC%202025.pdf) |
 | [IPEM S3-AI](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [IPEM S3-AI declaration (2026)](IPEM%20S3-AI%20DoC%202026.pdf) |
-| [ESPuno Pi Zero INT](https://docs.ditronix.net/code/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/Certification/) | Issued PDF pending |
-| [ESPuno Pi Zero U.FL](https://docs.ditronix.net/code/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/Certification/) | Issued PDF pending |
+| [ESPuno Pi Zero INT](https://docs.ditronix.net/code/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/Certification/#product-declarations-of-conformity) | [ESPuno Pi Zero INT declaration (2025)](ESPuno-Pi-Zero-INT%20DoC%202025.pdf) |
+| [ESPuno Pi Zero U.FL](https://docs.ditronix.net/code/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/Certification/#product-declarations-of-conformity) | [ESPuno Pi Zero U.FL declaration (2025)](ESPuno-Pi-Zero-U.FL%20DoC%202025.pdf) |
 
 ## Antennas and accessories
 
