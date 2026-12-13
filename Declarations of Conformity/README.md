@@ -44,3 +44,11 @@ These references cover the modules or components identified by the supplier. See
 ### Zhongkewei ATGM336H-5NR32 GNSS receiver
 
 - [ATGM336H-5NR32 supplier listing](https://www.lcsc.com/product-detail/Satellite-Positioning-Modules_ZHONGKEWEI-ATGM336H-5NR32_C5117921.html) — includes RoHS information.
+
+### JLCPCB
+
+These supplier documents cover the PCB samples identified in the reports. Use the records applicable to the production order alongside fitted-component records.
+
+- [RoHS Certificate of Conformity](https://rs.jlcpcb.com/static/file/rohs-certificate-of-conformity.pdf)
+- [REACH SVHC test report](https://rs.jlcpcb.com/static/file/reach-svhc-compliance.pdf)
+- [JLCPCB Certification Centre](https://jlcpcb.com/certifications)
