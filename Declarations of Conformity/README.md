@@ -62,3 +62,4 @@ All BOM components are checked for RoHS and REACH compliance.
 - [Mouser Electronics](https://www.mouser.com/en/esg-environmental/) — supplier environmental information and part-level RoHS and REACH records where available.
 - [DigiKey](https://www.digikey.com/en/resources/environmental/sustainability) — RoHS and REACH information and product-level status indicators.
 - [Farnell](https://uk.farnell.com/quality-legislation-and-environment/rohs) — product-level RoHS and REACH status and downloadable compliance certificates where available.
+- [RS Components](https://uk.rs-online.com/euro/img/task-requests/82014/rohs_reach_scandinavia_2020.pdf) — distributor statement on its approach to RoHS and REACH (July 2020).
