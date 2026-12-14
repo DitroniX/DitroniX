@@ -4,11 +4,21 @@
 
 | Product | Declaration of conformity |
 | --- | --- |
-| [EPEM E32](https://docs.ditronix.net/code/EPEM-Ethernet-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [EPEM E32 declaration (2025)](EPEM%20E32%20DoC%202025.pdf) |
-| [EPEM E36](https://docs.ditronix.net/code/EPEM-Ethernet-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [EPEM E36 declaration (2025)](EPEM%20E36%20DoC%202025.pdf) |
-| [IPEM S3-AI](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [IPEM S3-AI declaration (2026)](IPEM%20S3-AI%20DoC%202026.pdf) |
+| [AQIL](https://docs.ditronix.net/code/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/Certification/#product-declarations-of-conformity) | [AQIL declaration (2026)](AQIL%20DoC%202026.pdf) |
+| [AQIX](https://docs.ditronix.net/code/AQIX-Air-Quality-Monitor-IoT-Weather-Station/Certification/#product-declarations-of-conformity) | [AQIX declaration (2026)](AQIX%20DoC%202026.pdf) |
+| [CWX](https://docs.ditronix.net/code/CWX-Compact-Weather-Station/Certification/#product-declarations-of-conformity) | [CWX declaration (2024)](CWX%20DoC%202024.pdf) |
+| [EPEM E32](https://docs.ditronix.net/code/EPEM-Ethernet-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [EPEM E32 declaration (2026)](EPEM%20E32%20DoC%202026.pdf) |
+| [EPEM E36](https://docs.ditronix.net/code/EPEM-Ethernet-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [EPEM E36 declaration (2026)](EPEM%20E36%20DoC%202026.pdf) |
+| [ESPKite](https://docs.ditronix.net/code/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/Certification/#product-declarations-of-conformity) | [ESPKite declaration (2026)](ESPKite%20DoC%202026.pdf) |
+| [ESPKnack](https://docs.ditronix.net/code/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/Certification/#product-declarations-of-conformity) | [ESPKnack declaration (2026)](ESPKnack%20DoC%202026.pdf) |
+| [ESPRanger Standard](https://docs.ditronix.net/code/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/Certification/#product-declarations-of-conformity) | [ESPRanger Standard declaration (2025)](ESPRanger%20Standard%20DoC%202025.pdf) |
+| [ESPRanger U.FL](https://docs.ditronix.net/code/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/Certification/#product-declarations-of-conformity) | [ESPRanger U.FL declaration (2025)](ESPRanger%20U.FL%20DoC%202025.pdf) |
 | [ESPuno Pi Zero INT](https://docs.ditronix.net/code/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/Certification/#product-declarations-of-conformity) | [ESPuno Pi Zero INT declaration (2025)](ESPuno-Pi-Zero-INT%20DoC%202025.pdf) |
 | [ESPuno Pi Zero U.FL](https://docs.ditronix.net/code/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/Certification/#product-declarations-of-conformity) | [ESPuno Pi Zero U.FL declaration (2025)](ESPuno-Pi-Zero-U.FL%20DoC%202025.pdf) |
+| [IPEM Plus](https://docs.ditronix.net/code/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [IPEM Plus declaration (2026)](IPEM%20Plus%20DoC%202026.pdf) |
+| [IPEM S3-AI](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [IPEM S3-AI declaration (2026)](IPEM%20S3-AI%20DoC%202026.pdf) |
+| [IPEM SIX](https://docs.ditronix.net/code/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [IPEM SIX declaration (2026)](IPEM%20SIX%20DoC%202026.pdf) |
+| [WREN C5](https://docs.ditronix.net/code/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Certification/#product-declarations-of-conformity) | [WREN C5 declaration (2026)](WREN%20C5%20DoC%202026.pdf) |
 
 ## Antennas and accessories
 
