@@ -15,6 +15,7 @@
 | [ESPRanger U.FL](https://docs.ditronix.net/code/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/Certification/#product-declarations-of-conformity) | [ESPRanger U.FL declaration (2025)](ESPRanger%20U.FL%20DoC%202025.pdf) |
 | [ESPuno Pi Zero INT](https://docs.ditronix.net/code/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/Certification/#product-declarations-of-conformity) | [ESPuno Pi Zero INT declaration (2025)](ESPuno-Pi-Zero-INT%20DoC%202025.pdf) |
 | [ESPuno Pi Zero U.FL](https://docs.ditronix.net/code/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/Certification/#product-declarations-of-conformity) | [ESPuno Pi Zero U.FL declaration (2025)](ESPuno-Pi-Zero-U.FL%20DoC%202025.pdf) |
+| [IBEM C3](https://docs.ditronix.net/code/IBEM-IoT-Battery-Energy-Monitor/Certification/#product-declarations-of-conformity) | [IBEM C3 declaration (2024)](IBEM%20C3%20DoC%202024.pdf) |
 | [IPEM Plus](https://docs.ditronix.net/code/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [IPEM Plus declaration (2026)](IPEM%20Plus%20DoC%202026.pdf) |
 | [IPEM S3-AI](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [IPEM S3-AI declaration (2026)](IPEM%20S3-AI%20DoC%202026.pdf) |
 | [IPEM SIX](https://docs.ditronix.net/code/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/Certification/#product-declarations-of-conformity) | [IPEM SIX declaration (2026)](IPEM%20SIX%20DoC%202026.pdf) |
