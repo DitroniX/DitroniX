@@ -48,7 +48,7 @@ These references cover the modules or components identified by the supplier. See
 
 ### JLCPCB
 
-These supplier documents cover the PCB samples identified in the reports. Use the records applicable to the production order alongside fitted-component records.
+DitroniX monitors component selection, purchasing, PCB fabrication and board assembly through its production controls. We review the supplier records for each production order against the approved bill of materials to ensure compliance.
 
 - [RoHS Certificate of Conformity](https://rs.jlcpcb.com/static/file/rohs-certificate-of-conformity.pdf)
 - [REACH SVHC test report](https://rs.jlcpcb.com/static/file/reach-svhc-compliance.pdf)
