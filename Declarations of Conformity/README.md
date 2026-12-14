@@ -62,3 +62,14 @@ Use the manufacturer part number and production bill of materials to locate the 
 - [Mouser Electronics](https://www.mouser.com/en/esg-environmental/) — supplier environmental information and part-level RoHS and REACH records where available.
 - [DigiKey](https://www.digikey.com/en/resources/environmental/sustainability) — RoHS and REACH information and product-level status indicators.
 - [Farnell](https://uk.farnell.com/quality-legislation-and-environment/rohs) — product-level RoHS and REACH status and downloadable compliance certificates where available.
+
+### Part-level RoHS and REACH references
+
+These links match manufacturer part numbers or supplier part codes in the listed board BOMs. Distributor product pages show order-specific status and certificate access where available. Manufacturer documents describe the parts and scope stated in each record.
+
+| Manufacturer part | Example BOM matches | Distributor record | Manufacturer evidence |
+| --- | --- | --- | --- |
+| Texas Instruments TMP102AIDRLR | IPEM S3-AI, IPEM SIX, IPEM Plus, WREN C5, ESPKnack, ESPRanger | [DigiKey 1907043](https://www.digikey.sg/en/products/detail/texas-instruments/TMP102AIDRLR/1907043) · [Farnell 3124240](https://uk.farnell.com/texas-instruments/tmp102aidrlr/temperature-sensor-1deg-c-sot/dp/3124240) | [TI part-level RoHS and REACH report](https://www.ti.com/quality-reliability-packaging-download/es-mx/report?opn=TMP102AIDRLR) |
+| Sensirion SCD41-D-R2 | AQIL and AQIX, revision 1.2603.102 | [DigiKey 13684005](https://www.digikey.se/sv/products/detail/sensirion-ag/SCD41-D-R2/13684005) · [Farnell 3805717](https://uk.farnell.com/sensirion/scd41-d-r2/gas-sensor-carbon-dioxide-40000ppm/dp/3805717) | [Sensirion RoHS and REACH declaration covering SCD41](https://sensirion.com/media/documents/54BDF766/69E07F5E/Sensirion_REACH-RoHS-HalFree_CO2-Sensors.pdf) |
+| WIZnet W5500 | IPEM S3-AI and EPEM E36 | [DigiKey 4425702](https://www.digikey.com/en/products/detail/wiznet/W5500/4425702) | [WIZnet W5500 downloads, including RoHS and IC REACH statements](https://shop.wiznet.eu/en/w5500.html) |
+| Analog Devices DS3231SN#T&R | IPEM S3-AI, IPEM Plus, EPEM E36 and ESPKnack (JLCPCB C9866) | [Farnell 2798760](https://uk.farnell.com/analog-devices/ds3231sn-t-r/rtc-i2c-serial-5-5v-soic-16/dp/2798760) | See the Farnell product’s compliance section for its record. |
