@@ -56,7 +56,7 @@ DitroniX monitors component selection, purchasing, PCB fabrication and board ass
 
 ### Component distributors
 
-All BOM components are checked for RoHS and REACH compliance. See [JLCPCB fabrication evidence](#jlcpcb) for the separate PCB records.
+All BOM components are checked for RoHS and REACH compliance.
 
 - [LCSC Electronics](https://www.lcsc.com/blog/directives-on-hazardous-substances-rohs-and-reach/) — RoHS and REACH guidance. Check the manufacturer documentation for the individual part.
 - [Mouser Electronics](https://www.mouser.com/en/esg-environmental/) — supplier environmental information and part-level RoHS and REACH records where available.
