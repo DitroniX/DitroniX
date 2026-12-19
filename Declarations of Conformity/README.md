@@ -37,7 +37,6 @@ This declaration covers the FPC3710 antenna. Refer to it for ESP32-C6 board vari
 - [ESPKnack](https://docs.ditronix.net/projects/espknack/)
 - [ESPRanger](https://docs.ditronix.net/projects/espranger/)
 - [ESPuno Pi Zero U.FL](https://docs.ditronix.net/projects/espuno-pi-zero/)
-- [LPEM](https://docs.ditronix.net/projects/lpem/)
 
 ## Supplier compliance documents
 
