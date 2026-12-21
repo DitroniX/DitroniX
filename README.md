@@ -28,7 +28,7 @@ Open a board repository for its code, schematics, setup guides and issue tracker
 
 ## Latest boards and kits
 
-<p align="center"><a href="https://ditronix.github.io/projects/ipem-s3-ai/brochure/"><img src="https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20S3-AI%20-%20Overview.png?raw=true" alt="IPEM S3-AI Preview" width="49%"></a> <a href="https://ditronix.github.io/projects/ipem-six/brochure/"><img src="https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20-%20Overview.png?raw=true" alt="IPEM SIX Preview" width="49%"></a></p>
+<p align="center"><a href="https://ditronix.github.io/projects/ipem-s3-ai/brochure/"><img src="https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20S3-AI%20-%20Overview.png?raw=true" alt="IPEM S3-AI Preview" width="49%"></a> <a href="https://ditronix.github.io/projects/ipem-six/brochure/"><img src="https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20-%20Overview.png?raw=true" alt="IPEM SIX Preview" width="49%"></a></p>
 
 ## More boards and kits
 
