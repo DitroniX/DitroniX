@@ -2753,10 +2753,10 @@ Browse documentation for all public DitroniX GitHub projects. Open a project’s
 - [Certification/SN25C0297\_Espressif\_ESP32-C5-WROOM-1U\_EU-TEC.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Certification/SN25C0297_Espressif_ESP32-C5-WROOM-1U_EU-TEC.pdf)
 - [Code/WREN BT Demo/WREN BT Demo Operating Guide with Android Installation.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Code/WREN%20BT%20Demo/WREN%20BT%20Demo%20Operating%20Guide%20with%20Android%20Installation.pdf)
 - [Datasheets and Information/TCA6408A Datasheet.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Datasheets/TCA6408A%20Datasheet.pdf)
-- [Datasheets and Information/WREN ESP32C5 1.2606.104 Schematic BLK.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2606.104%20Schematic%20BLK.pdf)
-- [Datasheets and Information/WREN ESP32C5 1.2606.104 Schematic.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2606.104%20Schematic.pdf)
-- [Datasheets and Information/WREN ESP32C5 1.2610.104 Schematic BK.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2610.104%20Schematic%20BK.pdf)
-- [Datasheets and Information/WREN ESP32C5 1.2610.104 Schematic.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2610.104%20Schematic.pdf)
+- [Documents/Schematics/WREN ESP32C5 1.2611.105 Schematic.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2611.105%20Schematic.pdf)
+- [Documents/Schematics/WREN ESP32C5 1.2611.105 Schematic BK.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2611.105%20Schematic%20BK.pdf)
+- [Documents/Schematics/WREN ESP32C5 1.2610.104 Schematic.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2610.104%20Schematic.pdf)
+- [Documents/Schematics/WREN ESP32C5 1.2610.104 Schematic BK.pdf](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2610.104%20Schematic%20BK.pdf)
 
 </details>
 
